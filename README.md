@@ -96,4 +96,4 @@ Encontrou uma falha de segurança? Use **Security > Report a vulnerability** no 
 
 Projeto independente, sem vínculo com a TOTVS. TOTVS, Fluig, Protheus, Datasul, RM e WinThor são marcas de seus titulares.
 
-Ainda não há uma licença definida. Até lá, o código pode ser lido aqui, mas não há permissão geral de reutilização.
+Distribuído sob a [licença MIT](LICENSE). Você pode usar, alterar e redistribuir, inclusive comercialmente, mantendo o aviso de licença. O material é fornecido sem garantia. A licença não cobre as marcas citadas nem as fontes de terceiros apontadas por link, que seguem os termos de cada autor.
