@@ -1,0 +1,47 @@
+{
+  "id": "juridico/gestao-de-contratos",
+  "nome": "Gestão de contratos",
+  "categoria": "Jurídico",
+  "problema": "Controlar vigência",
+  "campos": [
+    {
+      "nome": "Contrato",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Parte",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Início",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    },
+    {
+      "nome": "Fim",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Jurídico",
+    "Gestor"
+  ],
+  "saida": "Vigência cadastrada",
+  "fontes": [
+    "C12",
+    "R12"
+  ],
+  "exemplo": {
+    "Contrato": "Contrato DEMO-1",
+    "Parte": "Parte DEMO-2",
+    "Início": "2027-02-03",
+    "Fim": "2027-02-04"
+  }
+}

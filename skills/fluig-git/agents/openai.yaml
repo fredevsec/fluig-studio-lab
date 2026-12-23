@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Git e documentação"
+  short_description: "Versionamento e entrega de projetos Fluig"
+  default_prompt: "Use $fluig-git para revisar as dependências e a entrega deste projeto Fluig."

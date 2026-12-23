@@ -1,0 +1,314 @@
+[
+  {
+    "area": "Financeiro",
+    "projeto": "Contas a pagar",
+    "filtro": "Título",
+    "retorno": "Fornecedor, vencimento, saldo",
+    "teste": "título já liquidado",
+    "resultado_proposto": "Título liberado"
+  },
+  {
+    "area": "Financeiro",
+    "projeto": "Reembolsos",
+    "filtro": "Despesa",
+    "retorno": "Categoria, limite aplicável",
+    "teste": "comprovante duplicado",
+    "resultado_proposto": "Reembolso validado"
+  },
+  {
+    "area": "Financeiro",
+    "projeto": "Prestação de contas",
+    "filtro": "Viagem",
+    "retorno": "Adiantamento, moeda",
+    "teste": "gastos sem conciliação",
+    "resultado_proposto": "Saldo para acerto"
+  },
+  {
+    "area": "Compras",
+    "projeto": "Solicitação de compras",
+    "filtro": "Produto",
+    "retorno": "Descrição, unidade, categoria",
+    "teste": "produto inativo",
+    "resultado_proposto": "Requisição liberada"
+  },
+  {
+    "area": "Compras",
+    "projeto": "Cotação",
+    "filtro": "Item",
+    "retorno": "Descrição, unidade de comparação",
+    "teste": "unidades incompatíveis",
+    "resultado_proposto": "Menor total por item"
+  },
+  {
+    "area": "Compras",
+    "projeto": "Aprovação de compras",
+    "filtro": "Requisição",
+    "retorno": "Proposta, total e rodada",
+    "teste": "proposta substituída",
+    "resultado_proposto": "Pedido simulado"
+  },
+  {
+    "area": "RH",
+    "projeto": "Admissão",
+    "filtro": "Candidato fictício",
+    "retorno": "Vaga, cargo",
+    "teste": "candidato sem vaga",
+    "resultado_proposto": "Admissão preparada"
+  },
+  {
+    "area": "RH",
+    "projeto": "Demissão",
+    "filtro": "Matrícula",
+    "retorno": "Vínculo, unidade",
+    "teste": "contrato já encerrado",
+    "resultado_proposto": "Desligamento conferido"
+  },
+  {
+    "area": "RH",
+    "projeto": "Férias",
+    "filtro": "Identidade autenticada",
+    "retorno": "Nome, chapa, filial e coligada",
+    "teste": "dois vínculos ativos",
+    "resultado_proposto": "Período registrado"
+  },
+  {
+    "area": "RH",
+    "projeto": "Horas extras",
+    "filtro": "Identidade autenticada",
+    "retorno": "Jornada, gestor",
+    "teste": "horário sobreposto",
+    "resultado_proposto": "Horas autorizadas"
+  },
+  {
+    "area": "Comercial",
+    "projeto": "Cadastro de clientes",
+    "filtro": "Código",
+    "retorno": "Empresa, segmento",
+    "teste": "cadastro em outra loja",
+    "resultado_proposto": "Cliente validado"
+  },
+  {
+    "area": "Comercial",
+    "projeto": "Pedidos",
+    "filtro": "Cliente",
+    "retorno": "Condição, tabela de preços",
+    "teste": "preço vencido",
+    "resultado_proposto": "Pedido liberado"
+  },
+  {
+    "area": "Comercial",
+    "projeto": "CRM",
+    "filtro": "Conta",
+    "retorno": "Responsável, carteira",
+    "teste": "conta sem acesso",
+    "resultado_proposto": "Oportunidade qualificada"
+  },
+  {
+    "area": "Fornecedores",
+    "projeto": "Cadastro de fornecedores",
+    "filtro": "Código",
+    "retorno": "Empresa, classificação",
+    "teste": "parceiro duplicado",
+    "resultado_proposto": "Fornecedor cadastrado"
+  },
+  {
+    "area": "Fornecedores",
+    "projeto": "Homologação",
+    "filtro": "Fornecedor",
+    "retorno": "Documento, validade",
+    "teste": "certificado vencido",
+    "resultado_proposto": "Fornecedor habilitado"
+  },
+  {
+    "area": "Fornecedores",
+    "projeto": "Avaliação",
+    "filtro": "Entrega",
+    "retorno": "Fornecedor, pedido",
+    "teste": "entrega de outro fornecedor",
+    "resultado_proposto": "Avaliação publicada"
+  },
+  {
+    "area": "Qualidade",
+    "projeto": "Não conformidades",
+    "filtro": "Desvio",
+    "retorno": "Área, responsável",
+    "teste": "desvio encerrado",
+    "resultado_proposto": "Desvio tratado"
+  },
+  {
+    "area": "Qualidade",
+    "projeto": "POPs",
+    "filtro": "Procedimento",
+    "retorno": "Revisão vigente, autor",
+    "teste": "edição concorrente",
+    "resultado_proposto": "Revisão vigente"
+  },
+  {
+    "area": "Qualidade",
+    "projeto": "Auditorias",
+    "filtro": "Controle",
+    "retorno": "Área, auditor",
+    "teste": "evidência restrita",
+    "resultado_proposto": "Relatório concluído"
+  },
+  {
+    "area": "Logística",
+    "projeto": "Estoque",
+    "filtro": "Item e armazém",
+    "retorno": "Saldo, unidade",
+    "teste": "saldo alterado no envio",
+    "resultado_proposto": "Novo saldo"
+  },
+  {
+    "area": "Logística",
+    "projeto": "Expedição",
+    "filtro": "Pedido",
+    "retorno": "Volumes previstos e destino",
+    "teste": "pedido bloqueado",
+    "resultado_proposto": "Carga liberada"
+  },
+  {
+    "area": "Logística",
+    "projeto": "Transporte",
+    "filtro": "Carga",
+    "retorno": "Origem, destino",
+    "teste": "carga entregue",
+    "resultado_proposto": "Entrega confirmada"
+  },
+  {
+    "area": "Jurídico",
+    "projeto": "Gestão de contratos",
+    "filtro": "Contrato",
+    "retorno": "Parte, vigência",
+    "teste": "aditivo vigente",
+    "resultado_proposto": "Vigência cadastrada"
+  },
+  {
+    "area": "Jurídico",
+    "projeto": "Aprovação de contratos",
+    "filtro": "Contrato",
+    "retorno": "Versão, valor",
+    "teste": "minuta substituída",
+    "resultado_proposto": "Minuta aprovada"
+  },
+  {
+    "area": "TI",
+    "projeto": "Help Desk",
+    "filtro": "Serviço",
+    "retorno": "Fila, prioridade padrão",
+    "teste": "serviço indisponível",
+    "resultado_proposto": "Atendimento encaminhado"
+  },
+  {
+    "area": "TI",
+    "projeto": "Gestão de chamados",
+    "filtro": "Chamado",
+    "retorno": "Equipe, situação",
+    "teste": "chamado encerrado",
+    "resultado_proposto": "Chamado encerrado"
+  },
+  {
+    "area": "GED",
+    "projeto": "Gestão documental",
+    "filtro": "Documento",
+    "retorno": "Pasta, revisão",
+    "teste": "acesso negado",
+    "resultado_proposto": "Documento classificado"
+  },
+  {
+    "area": "GED",
+    "projeto": "Aprovações documentais",
+    "filtro": "Documento",
+    "retorno": "Revisão, aprovador",
+    "teste": "revisão obsoleta",
+    "resultado_proposto": "Publicação autorizada"
+  },
+  {
+    "area": "Integrações",
+    "projeto": "Protheus",
+    "filtro": "Empresa e filial",
+    "retorno": "Centros de custo permitidos",
+    "teste": "filial compartilhada",
+    "resultado_proposto": "Centro de custo localizado"
+  },
+  {
+    "area": "Integrações",
+    "projeto": "RM",
+    "filtro": "Coligada e referência",
+    "retorno": "IDMOV, situação",
+    "teste": "retorno incerto",
+    "resultado_proposto": "Movimento conciliado"
+  },
+  {
+    "area": "Integrações",
+    "projeto": "Datasul",
+    "filtro": "Unidade e vínculo",
+    "retorno": "Situação do contrato",
+    "teste": "estabelecimento divergente",
+    "resultado_proposto": "Avaliação conciliada"
+  },
+  {
+    "area": "Integrações",
+    "projeto": "WinThor",
+    "filtro": "Loja e título",
+    "retorno": "Valor, situação",
+    "teste": "título já enviado",
+    "resultado_proposto": "Título conciliado"
+  },
+  {
+    "area": "Portais",
+    "projeto": "Widgets",
+    "filtro": "Componente",
+    "retorno": "Público, configuração",
+    "teste": "instância duplicada",
+    "resultado_proposto": "Widget revisado"
+  },
+  {
+    "area": "Portais",
+    "projeto": "Dashboards",
+    "filtro": "Indicador e período",
+    "retorno": "Meta, realizado",
+    "teste": "meta zero",
+    "resultado_proposto": "Atingimento da meta"
+  },
+  {
+    "area": "Portais",
+    "projeto": "Intranets",
+    "filtro": "Público",
+    "retorno": "Canais autorizados",
+    "teste": "grupo restrito",
+    "resultado_proposto": "Comunicado liberado"
+  },
+  {
+    "area": "Portais",
+    "projeto": "Portal de clientes",
+    "filtro": "Cliente e pedido",
+    "retorno": "Situação, previsão",
+    "teste": "pedido de outra conta",
+    "resultado_proposto": "Posição do pedido"
+  },
+  {
+    "area": "Portais",
+    "projeto": "Portal de notas fiscais",
+    "filtro": "Fornecedor, série e número",
+    "retorno": "Recebimento, situação",
+    "teste": "nota repetida",
+    "resultado_proposto": "Nota recebida"
+  },
+  {
+    "area": "Comercial",
+    "projeto": "Garantias",
+    "filtro": "Série",
+    "retorno": "Produto, validade",
+    "teste": "ocorrência após validade",
+    "resultado_proposto": "Garantia aceita"
+  },
+  {
+    "area": "TI",
+    "projeto": "Ordens de serviço",
+    "filtro": "Equipamento",
+    "retorno": "Local, técnico",
+    "teste": "ordem já aberta",
+    "resultado_proposto": "Serviço aceito"
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Integração WinThor"
+  short_description: "Conferir pedidos, itens e posições no WinThor"
+  default_prompt: "Use $fluig-winthor para investigar divergência de posição entre cabeçalho e itens de um pedido."

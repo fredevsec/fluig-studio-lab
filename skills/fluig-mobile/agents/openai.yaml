@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · My Fluig e uso offline"
+  short_description: "Testar formulários móveis e resolver conflitos offline"
+  default_prompt: "Use $fluig-mobile para testar reconexão após mudança de revisão enquanto a solicitação estava offline."

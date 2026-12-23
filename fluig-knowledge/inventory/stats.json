@@ -1,0 +1,223 @@
+{
+  "R01": {
+    "files": 129,
+    "static": 126,
+    "blobs": 124,
+    "date": "2026-12-11",
+    "diagrams": [],
+    "packages": 0
+  },
+  "R02": {
+    "files": 146,
+    "static": 126,
+    "blobs": 115,
+    "date": "2026-12-08",
+    "diagrams": [],
+    "packages": 1
+  },
+  "R03": {
+    "files": 12,
+    "static": 11,
+    "blobs": 9,
+    "date": "2019-06-20",
+    "diagrams": [
+      "solicitacaodecompra"
+    ],
+    "packages": 0
+  },
+  "R04": {
+    "files": 37,
+    "static": 25,
+    "blobs": 21,
+    "date": "2021-12-27",
+    "diagrams": [
+      "protheus_centro_custo",
+      "rm_cadastro_produto_estoque"
+    ],
+    "packages": 0
+  },
+  "R05": {
+    "files": 133,
+    "static": 62,
+    "blobs": 61,
+    "date": "2021-12-27",
+    "diagrams": [],
+    "packages": 5
+  },
+  "R06": {
+    "files": 102,
+    "static": 57,
+    "blobs": 50,
+    "date": "2021-03-01",
+    "diagrams": [
+      "protheus_cadastro_clientes",
+      "rm_cadastro_produto_estoque"
+    ],
+    "packages": 2
+  },
+  "R07": {
+    "files": 78,
+    "static": 58,
+    "blobs": 58,
+    "date": "2022-05-26",
+    "diagrams": [],
+    "packages": 0
+  },
+  "R08": {
+    "files": 41,
+    "static": 14,
+    "blobs": 12,
+    "date": "2017-09-11",
+    "diagrams": [],
+    "packages": 2
+  },
+  "R09": {
+    "files": 21,
+    "static": 8,
+    "blobs": 8,
+    "date": "2017-08-17",
+    "diagrams": [
+      "ForcaVenda",
+      "ForcaVenda"
+    ],
+    "packages": 1
+  },
+  "R10": {
+    "files": 47,
+    "static": 34,
+    "blobs": 34,
+    "date": "2017-08-21",
+    "diagrams": [
+      "HELP_DESK",
+      "HELP_DESK"
+    ],
+    "packages": 1
+  },
+  "R11": {
+    "files": 226,
+    "static": 69,
+    "blobs": 65,
+    "date": "2021-12-27",
+    "diagrams": [
+      "portal_avaliar_feedback"
+    ],
+    "packages": 5
+  },
+  "R12": {
+    "files": 717,
+    "static": 234,
+    "blobs": 223,
+    "date": "2018-09-23",
+    "diagrams": [
+      "AnálisedeRenda",
+      "AvaliarCandidato",
+      "ComprarDólar",
+      "ContrataçãodeColaborador",
+      "FechamentodeVendas",
+      "PropostadeSeguro",
+      "VendadeAutomóvel",
+      "CadastrodeNovoPontoComercial",
+      "NovoPontoComercial",
+      "webinar_atendimento",
+      "Entidades"
+    ],
+    "packages": 16
+  },
+  "R13": {
+    "files": 692,
+    "static": 358,
+    "blobs": 269,
+    "date": "2018-07-31",
+    "diagrams": [],
+    "packages": 1
+  },
+  "R14": {
+    "files": 126,
+    "static": 29,
+    "blobs": 38,
+    "date": "2021-02-19",
+    "diagrams": [],
+    "packages": 9
+  },
+  "R15": {
+    "files": 20,
+    "static": 20,
+    "blobs": 13,
+    "date": "",
+    "diagrams": [
+      "solicitacao_compra"
+    ],
+    "packages": 0
+  },
+  "R17": {
+    "files": 18,
+    "static": 16,
+    "blobs": 12,
+    "date": "2018-08-15",
+    "diagrams": [
+      "TarefaAquisicao"
+    ],
+    "packages": 0
+  },
+  "R18": {
+    "files": 381,
+    "static": 277,
+    "blobs": 235,
+    "date": "2017-08-04",
+    "diagrams": [
+      "aprovacao_pc",
+      "aprovacao_sc"
+    ],
+    "packages": 13
+  },
+  "R19": {
+    "files": 691,
+    "static": 611,
+    "blobs": 455,
+    "date": "2026-11-26",
+    "diagrams": [],
+    "packages": 1
+  },
+  "R20": {
+    "files": 356,
+    "static": 327,
+    "blobs": 300,
+    "date": "2026-12-12",
+    "diagrams": [],
+    "packages": 0
+  },
+  "R21": {
+    "files": 17,
+    "static": 17,
+    "blobs": 14,
+    "date": "2026-05-29",
+    "diagrams": [],
+    "packages": 0
+  },
+  "X01": {
+    "files": 10,
+    "static": 10,
+    "blobs": 8,
+    "date": "",
+    "diagrams": [
+      "solicitacaodecompra"
+    ],
+    "packages": 0
+  },
+  "X02": {
+    "files": 6,
+    "static": 6,
+    "blobs": 3,
+    "date": "",
+    "diagrams": [],
+    "packages": 0
+  },
+  "X03": {
+    "files": 3,
+    "static": 3,
+    "blobs": 2,
+    "date": "",
+    "diagrams": [],
+    "packages": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "portais/widgets",
+  "nome": "Widgets",
+  "categoria": "Portais",
+  "problema": "Planejar componente por público",
+  "campos": [
+    {
+      "nome": "Componente",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Público",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Fonte",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Editor",
+    "Administrador"
+  ],
+  "saida": "Widget revisado",
+  "fontes": [
+    "R05",
+    "R08"
+  ],
+  "exemplo": {
+    "Componente": "Componente DEMO-1",
+    "Público": "Público DEMO-2",
+    "Fonte": "Fonte DEMO-3"
+  }
+}

@@ -1,0 +1,53 @@
+Financeiro
+Contas a pagar|Evitar títulos duplicados|Título,Valor$,Vencimento@|Fiscal>Financeiro>Tesouraria|Título liberado|C07 R15
+Reembolsos|Conferir despesas individuais|Despesa,Valor$,Comprovante|Gestor>Financeiro|Reembolso validado|R12 M03
+Prestação de contas|Apurar saldo do adiantamento|Viagem,Adiantamento$,Gasto$|Gestor>Controladoria|Saldo para acerto|M03 R12
+Compras
+Solicitação de compras|Justificar necessidade por centro de custo|Produto,Quantidade#,Centro de custo,Justificativa|Gestor>Compras|Requisição liberada|R03 R15 R18
+Cotação|Comparar ofertas equivalentes por item|Item,Quantidade#,Fornecedor A,Unitário A$,Fornecedor B,Unitário B$|Comprador>Analista|Menor total por item|R03
+Aprovação de compras|Registrar decisão de compra|Requisição,Proposta,Total$,ERP:RM/Protheus|Gestor>Diretoria>Compras|Pedido simulado|R15 R16 R18
+RH
+Admissão|Coordenar integração do colaborador|Candidato fictício,Cargo,Início@|Gestor>RH>TI|Admissão preparada|R12 C13
+Demissão|Coordenar baixa de vínculo|Matrícula,Saída@,Unidade|RH>TI>Patrimônio|Desligamento conferido|C08
+Férias|Planejar ausência|Início@,Fim@,Substituto|Gestor>RH|Período registrado|R12 R15
+Horas extras|Autorizar jornada adicional|Data@,Horas#,Motivo|Gestor>RH|Horas autorizadas|C04
+Comercial
+Cadastro de clientes|Evitar cadastros conflitantes|Código,Empresa,Segmento|Comercial>Fiscal|Cliente validado|R06 C01
+Pedidos|Conferir condições de venda|Cliente,Produto,Quantidade#,Preço$|Comercial>Crédito>Expedição|Pedido liberado|R09
+CRM|Acompanhar oportunidades|Oportunidade,Conta,Receita prevista$,Próximo contato@|Vendedor>Gestor comercial|Oportunidade qualificada|C14 C19
+Fornecedores
+Cadastro de fornecedores|Consolidar identificação do parceiro|Código,Empresa,Categoria|Fiscal>Contabilidade|Fornecedor cadastrado|C05
+Homologação|Verificar documentação vigente|Fornecedor,Documento,Validade@,Análise@|Qualidade>Compras|Fornecedor habilitado|C05
+Avaliação|Registrar desempenho por entrega|Fornecedor,Entrega,Nota%,Parecer|Recebimento>Qualidade|Avaliação publicada|C05 C09
+Qualidade
+Não conformidades|Tratar desvio e verificar eficácia|Desvio,Causa,Ação corretiva,Prazo@|Responsável>Qualidade|Desvio tratado|C09 R12
+POPs|Controlar revisão de procedimentos|Procedimento,Revisão#,Alteração|Revisor>Qualidade|Revisão vigente|C02
+Auditorias|Acompanhar evidências de controle|Área,Controle,Evidência,Data@|Auditor>Gestor|Relatório concluído|C09
+Logística
+Estoque|Controlar saída de material|Item,Armazém,Saldo#,Retirada#|Almoxarife>Supervisor|Novo saldo|R04 C20
+Expedição|Agendar carregamento|Pedido,Doca,Volumes#,Data@|Separação>Conferência|Carga liberada|C10 C03
+Transporte|Acompanhar entrega|Carga,Origem,Destino,Previsão@|Transportadora>Recebedor|Entrega confirmada|C03
+Jurídico
+Gestão de contratos|Controlar vigência|Contrato,Parte,Início@,Fim@|Jurídico>Gestor|Vigência cadastrada|C12 R12
+Aprovação de contratos|Formalizar aceite de minuta|Contrato,Versão#,Objeto,Valor$|Jurídico>Diretoria|Minuta aprovada|C12 R12
+TI
+Help Desk|Classificar solicitação de suporte|Serviço,Sintoma,Impacto:Baixo/Médio/Alto|Suporte>Especialista|Atendimento encaminhado|R10
+Gestão de chamados|Verificar solução entregue|Chamado,Equipe,Solução|Técnico>Solicitante|Chamado encerrado|R10 C21
+GED
+Gestão documental|Classificar documento e controlar acesso|Documento,Pasta,Versão#,Acesso:Equipe/Restrito|Arquivista>Gestor|Documento classificado|C12 C15
+Aprovações documentais|Confirmar revisão para publicação|Documento,Revisão#,Parecer|Revisor>Publicador|Publicação autorizada|C02
+Integrações
+Protheus|Consultar centro de custo|Empresa,Filial,Centro de custo|Integração>Conferência|Centro de custo localizado|R04 R18
+RM|Conferir movimento de compra|Coligada,Filial,Referência,Total$|Integração>Conferência|Movimento conciliado|R15 R16
+Datasul|Simular avaliação de experiência|Unidade,Vínculo,Nota%|RH>Integração|Avaliação conciliada|C06
+WinThor|Simular envio de título|Loja,Título,Valor$|Financeiro>Integração|Título conciliado|C07
+Portais
+Widgets|Planejar componente por público|Componente,Público,Fonte|Editor>Administrador|Widget revisado|R05 R08
+Dashboards|Medir indicadores por período|Indicador,Período,Realizado$,Meta$|Analista>Gestor|Atingimento da meta|R14
+Intranets|Revisar comunicado interno|Título,Público,Texto,Publicação@|Comunicação>Editor|Comunicado liberado|C17 R11
+Portal de clientes|Acompanhar pedido da conta|Cliente,Pedido,Consulta|Atendimento>Comercial|Posição do pedido|C01 R07
+Portal de notas fiscais|Conferir nota enviada|Fornecedor,Número,Série,Valor$|Fiscal>Financeiro|Nota recebida|M01 M02
+Comercial
+Garantias|Conferir elegibilidade de peça|Peça,Série,Ocorrência@,Validade@|Técnico>Comercial|Garantia aceita|C06
+TI
+Ordens de serviço|Acompanhar execução técnica|Equipamento,Serviço,Prazo@|Planejador>Técnico>Solicitante|Serviço aceito|P01 R10

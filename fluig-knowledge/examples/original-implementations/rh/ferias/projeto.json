@@ -1,0 +1,68 @@
+{
+  "id": "rh/ferias",
+  "nome": "Férias",
+  "categoria": "RH",
+  "problema": "Planejar ausência",
+  "campos": [
+    {
+      "nome": "Nome",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Chapa",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "E-mail",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Filial",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Início",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    },
+    {
+      "nome": "Fim",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    },
+    {
+      "nome": "Substituto",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Gestor",
+    "RH"
+  ],
+  "saida": "Período registrado",
+  "fontes": [
+    "R12",
+    "R15"
+  ],
+  "exemplo": {
+    "Nome": "Pessoa Exemplo",
+    "Chapa": "0007",
+    "E-mail": "teste@example.invalid",
+    "Filial": "F01",
+    "Início": "2027-02-05",
+    "Fim": "2027-02-06",
+    "Substituto": "Substituto DEMO-7"
+  }
+}

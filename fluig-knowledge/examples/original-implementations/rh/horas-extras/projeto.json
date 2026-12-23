@@ -1,0 +1,39 @@
+{
+  "id": "rh/horas-extras",
+  "nome": "Horas extras",
+  "categoria": "RH",
+  "problema": "Autorizar jornada adicional",
+  "campos": [
+    {
+      "nome": "Data",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    },
+    {
+      "nome": "Horas",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Motivo",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Gestor",
+    "RH"
+  ],
+  "saida": "Horas autorizadas",
+  "fontes": [
+    "C04"
+  ],
+  "exemplo": {
+    "Data": "2027-02-01",
+    "Horas": "4",
+    "Motivo": "Motivo DEMO-3"
+  }
+}

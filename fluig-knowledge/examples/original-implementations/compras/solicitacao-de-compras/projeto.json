@@ -1,0 +1,48 @@
+{
+  "id": "compras/solicitacao-de-compras",
+  "nome": "Solicitação de compras",
+  "categoria": "Compras",
+  "problema": "Justificar necessidade por centro de custo",
+  "campos": [
+    {
+      "nome": "Produto",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Quantidade",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Centro de custo",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Justificativa",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Gestor",
+    "Compras"
+  ],
+  "saida": "Requisição liberada",
+  "fontes": [
+    "R03",
+    "R15",
+    "R18"
+  ],
+  "exemplo": {
+    "Produto": "Produto DEMO-1",
+    "Quantidade": "4",
+    "Centro de custo": "Centro de custo DEMO-3",
+    "Justificativa": "Justificativa DEMO-4"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "juridico/aprovacao-de-contratos",
+  "nome": "Aprovação de contratos",
+  "categoria": "Jurídico",
+  "problema": "Formalizar aceite de minuta",
+  "campos": [
+    {
+      "nome": "Contrato",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Versão",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Objeto",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Valor",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Jurídico",
+    "Diretoria"
+  ],
+  "saida": "Minuta aprovada",
+  "fontes": [
+    "C12",
+    "R12"
+  ],
+  "exemplo": {
+    "Contrato": "Contrato DEMO-1",
+    "Versão": "4",
+    "Objeto": "Objeto DEMO-3",
+    "Valor": "8"
+  }
+}

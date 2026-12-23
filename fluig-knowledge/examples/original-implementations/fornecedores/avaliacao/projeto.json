@@ -1,0 +1,47 @@
+{
+  "id": "fornecedores/avaliacao",
+  "nome": "Avaliação",
+  "categoria": "Fornecedores",
+  "problema": "Registrar desempenho por entrega",
+  "campos": [
+    {
+      "nome": "Fornecedor",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Entrega",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Nota",
+      "tipo": "number",
+      "marca": "%",
+      "opcoes": null
+    },
+    {
+      "nome": "Parecer",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Recebimento",
+    "Qualidade"
+  ],
+  "saida": "Avaliação publicada",
+  "fontes": [
+    "C05",
+    "C09"
+  ],
+  "exemplo": {
+    "Fornecedor": "Fornecedor DEMO-1",
+    "Entrega": "Entrega DEMO-2",
+    "Nota": "6",
+    "Parecer": "Parecer DEMO-4"
+  }
+}

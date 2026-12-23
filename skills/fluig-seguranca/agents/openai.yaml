@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Segurança de aplicações"
+  short_description: "Revisar permissões, dados e integrações no Fluig"
+  default_prompt: "Use $fluig-seguranca para revisar o isolamento por filial na consulta de funcionários."

@@ -1,0 +1,47 @@
+{
+  "id": "portais/intranets",
+  "nome": "Intranets",
+  "categoria": "Portais",
+  "problema": "Revisar comunicado interno",
+  "campos": [
+    {
+      "nome": "Título",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Público",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Texto",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Publicação",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Comunicação",
+    "Editor"
+  ],
+  "saida": "Comunicado liberado",
+  "fontes": [
+    "C17",
+    "R11"
+  ],
+  "exemplo": {
+    "Título": "Título DEMO-1",
+    "Público": "Público DEMO-2",
+    "Texto": "Texto DEMO-3",
+    "Publicação": "2027-02-04"
+  }
+}

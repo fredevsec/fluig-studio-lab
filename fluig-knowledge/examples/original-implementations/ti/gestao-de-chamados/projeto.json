@@ -1,0 +1,40 @@
+{
+  "id": "ti/gestao-de-chamados",
+  "nome": "Gestão de chamados",
+  "categoria": "TI",
+  "problema": "Verificar solução entregue",
+  "campos": [
+    {
+      "nome": "Chamado",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Equipe",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Solução",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Técnico",
+    "Solicitante"
+  ],
+  "saida": "Chamado encerrado",
+  "fontes": [
+    "R10",
+    "C21"
+  ],
+  "exemplo": {
+    "Chamado": "Chamado DEMO-1",
+    "Equipe": "Equipe DEMO-2",
+    "Solução": "Solução DEMO-3"
+  }
+}

@@ -1,0 +1,76 @@
+# Coleta de 14/12/2026
+
+Transições reconstruídas por resultado da coleta. Para git-tree o hash e o tamanho descrevem o inventário. A árvore identifica cada original por SHA-256 e, se retido, por object. Para web, o hash identifica a resposta quando disponível. Para PDF, identifica o arquivo. C06 a C08 compartilham uma página. X01 repete a estrutura de R03. R16 documenta R15. P07 permanece em aberto.
+
+- R01 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R01.json) 
+- R02 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R02.json) 
+- R03 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R03.json) 
+- R04 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R04.json) 
+- R05 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R05.json) 
+- R06 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R06.json) 
+- R07 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R07.json) 
+- R08 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R08.json) 
+- R09 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R09.json) 
+- R10 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R10.json) 
+- R11 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R11.json) 
+- R12 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R12.json) 
+- R13 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R13.json) 
+- R14 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R14.json) 
+- R15 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R15.json) 
+- R16 • PENDING → REFERENCE_ONLY · [registro](log/R16.json) 200
+- R17 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R17.json) 
+- R18 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R18.json) 
+- R19 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R19.json) 
+- R20 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R20.json) 
+- R21 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/R21.json) 
+- R22 • PENDING → REFERENCE_ONLY · [registro](log/R22.json) 200
+- D01 • PENDING → REFERENCE_ONLY · [registro](log/D01.json) 200
+- D02 • PENDING → REFERENCE_ONLY · [registro](log/D02.json) 200
+- D03 • PENDING → REFERENCE_ONLY · [registro](log/D03.json) 200
+- D04 • PENDING → REFERENCE_ONLY · [registro](log/D04.json) 200
+- D05 • PENDING → BLOCKED · [registro](log/D05.json) 403
+- D06 • PENDING → REFERENCE_ONLY · [registro](log/D06.json) 200
+- D07 • PENDING → REFERENCE_ONLY · [registro](log/D07.json) 200
+- D08 • PENDING → REFERENCE_ONLY · [registro](log/D08.json) 200
+- D09 • PENDING → REFERENCE_ONLY · [registro](log/D09.json) 200
+- P01 • PENDING → REFERENCE_ONLY → DOWNLOADED · [registro](log/P01.json) 200
+- P02 • PENDING → BLOCKED · [registro](log/P02.json) SSLError
+- P03 • PENDING → REFERENCE_ONLY → DOWNLOADED · [registro](log/P03.json) 200
+- P04 • PENDING → REJECTED · [registro](log/P04.json) 200
+- P05 • PENDING → REFERENCE_ONLY → DOWNLOADED · [registro](log/P05.json) 200
+- P06 • PENDING → REFERENCE_ONLY → DOWNLOADED · [registro](log/P06.json) 200
+- P07 • PENDING → BLOCKED · [registro](log/P07.json) 405
+- P08 • PENDING → BLOCKED · [registro](log/P08.json) 403
+- P09 • PENDING → BLOCKED · [registro](log/P09.json) 403
+- P10 • PENDING → BLOCKED · [registro](log/P10.json) 403
+- C01 • PENDING → REFERENCE_ONLY · [registro](log/C01.json) 200
+- C02 • PENDING → REFERENCE_ONLY · [registro](log/C02.json) 200
+- C03 • PENDING → REFERENCE_ONLY · [registro](log/C03.json) 200
+- C04 • PENDING → REFERENCE_ONLY · [registro](log/C04.json) 200
+- C05 • PENDING → REFERENCE_ONLY · [registro](log/C05.json) 200
+- C06 • PENDING → REFERENCE_ONLY · [registro](log/C06.json) 200
+- C07 • PENDING → REFERENCE_ONLY · [registro](log/C06.json) 200
+- C08 • PENDING → REFERENCE_ONLY · [registro](log/C06.json) 200
+- C09 • PENDING → REFERENCE_ONLY · [registro](log/C09.json) 200
+- C10 • PENDING → REFERENCE_ONLY · [registro](log/C10.json) 200
+- C11 • PENDING → REFERENCE_ONLY · [registro](log/C11.json) 200
+- C12 • PENDING → REFERENCE_ONLY · [registro](log/C12.json) 200
+- C13 • PENDING → REFERENCE_ONLY · [registro](log/C13.json) 200
+- C14 • PENDING → REFERENCE_ONLY · [registro](log/C14.json) 200
+- C15 • PENDING → REFERENCE_ONLY · [registro](log/C15.json) 200
+- C16 • PENDING → REFERENCE_ONLY · [registro](log/C16.json) 200
+- C17 • PENDING → REFERENCE_ONLY · [registro](log/C17.json) 200
+- C18 • PENDING → BLOCKED · [registro](log/C18.json) 403
+- C19 • PENDING → REFERENCE_ONLY · [registro](log/C19.json) 200
+- C20 • PENDING → REFERENCE_ONLY · [registro](log/C20.json) 200
+- C21 • PENDING → REFERENCE_ONLY · [registro](log/C21.json) 200
+- M01 • PENDING → REFERENCE_ONLY · [registro](log/M01.json) 200
+- M02 • PENDING → REFERENCE_ONLY · [registro](log/M02.json) 200
+- M03 • PENDING → REFERENCE_ONLY · [registro](log/M03.json) 200
+- E01 • PENDING → BLOCKED · [registro](log/E01.json) 403
+- E02 • PENDING → BLOCKED · [registro](log/E02.json) 403
+- E03 • PENDING → REFERENCE_ONLY → DOWNLOADED · [registro](log/E03.json) 200
+- E04 • PENDING · [registro](log/E04.json) 200
+- X01 • PENDING → VERIFIED → DOWNLOADED → DUPLICATE · [registro](log/X01.json) 
+- X02 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/X02.json) 
+- X03 • PENDING → VERIFIED → DOWNLOADED → ANALYZED · [registro](log/X03.json)

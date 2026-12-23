@@ -1,0 +1,47 @@
+{
+  "id": "comercial/pedidos",
+  "nome": "Pedidos",
+  "categoria": "Comercial",
+  "problema": "Conferir condições de venda",
+  "campos": [
+    {
+      "nome": "Cliente",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Produto",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Quantidade",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Preço",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Comercial",
+    "Crédito",
+    "Expedição"
+  ],
+  "saida": "Pedido liberado",
+  "fontes": [
+    "R09"
+  ],
+  "exemplo": {
+    "Cliente": "Cliente DEMO-1",
+    "Produto": "Produto DEMO-2",
+    "Quantidade": "6",
+    "Preço": "8"
+  }
+}

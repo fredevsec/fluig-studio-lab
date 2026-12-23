@@ -1,0 +1,41 @@
+{
+  "id": "rh/admissao",
+  "nome": "Admissão",
+  "categoria": "RH",
+  "problema": "Coordenar integração do colaborador",
+  "campos": [
+    {
+      "nome": "Candidato fictício",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Cargo",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Início",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Gestor",
+    "RH",
+    "TI"
+  ],
+  "saida": "Admissão preparada",
+  "fontes": [
+    "R12",
+    "C13"
+  ],
+  "exemplo": {
+    "Candidato fictício": "Candidato fictício DEMO-1",
+    "Cargo": "Cargo DEMO-2",
+    "Início": "2027-02-03"
+  }
+}

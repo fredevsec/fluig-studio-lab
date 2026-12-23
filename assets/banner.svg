@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+<title id="t">fluig-studio-lab</title>
+<desc id="d">Diagrama de aprovação com três saídas, aprovar, devolver e recusar, ao lado do nome do projeto.</desc>
+<defs>
+<pattern id="grade" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#2B5450"/></pattern>
+<marker id="s1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F3EBDD"/></marker>
+<marker id="s2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F2B544"/></marker>
+<marker id="s3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F07A5F"/></marker>
+</defs>
+<rect width="1280" height="400" fill="#123634"/>
+<rect x="600" width="680" height="400" fill="#0E2B2A"/>
+<rect x="600" y="-120" width="680" height="640" fill="url(#grade)"/>
+<g font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif">
+<text x="64" y="166" font-size="66" font-weight="600" fill="#F3EBDD">fluig-studio-lab</text>
+<text x="66" y="220" font-size="25" fill="#C9DAD2">Fluxos de aprovação para testar no</text>
+<text x="66" y="253" font-size="25" fill="#C9DAD2">navegador e homologar no Fluig Studio</text>
+<text x="66" y="314" font-size="20" fill="#F2B544">39 fluxos, 12 áreas, 27 skills para agentes</text>
+<g fill="none" stroke="#F3EBDD" stroke-width="2.5">
+<path d="M686 200H722" marker-end="url(#s1)"/>
+<path d="M858 200H894" marker-end="url(#s1)"/>
+<path d="M1030 200H1064" marker-end="url(#s1)"/>
+<path d="M1144 200H1194" marker-end="url(#s1)"/>
+</g>
+<path d="M1105 160V96H791V164" fill="none" stroke="#F2B544" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#s2)"/>
+<path d="M1105 240V302H1194" fill="none" stroke="#F07A5F" stroke-width="2.5" marker-end="url(#s3)"/>
+<circle cx="664" cy="200" r="20" fill="#7CC6A4"/>
+<g fill="#F3EBDD"><rect x="724" y="166" width="134" height="68" rx="8"/><rect x="896" y="166" width="134" height="68" rx="8"/></g>
+<g fill="#123634" font-size="21" font-weight="600" text-anchor="middle"><text x="791" y="207">Solicitar</text><text x="963" y="207">Analisar</text></g>
+<path d="M1105 160L1145 200L1105 240L1065 200z" fill="#F2B544"/>
+<path d="M1094 189L1116 211M1116 189L1094 211" stroke="#123634" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1217" cy="200" r="19" fill="#7CC6A4" stroke="#F3EBDD" stroke-width="5"/>
+<circle cx="1217" cy="302" r="19" fill="#0E2B2A" stroke="#F07A5F" stroke-width="5"/>
+<path d="M1210 295L1224 309M1224 295L1210 309" stroke="#F07A5F" stroke-width="3.5" stroke-linecap="round"/>
+<g font-size="19"><text x="948" y="84" text-anchor="middle" fill="#F2B544">devolver</text><text x="1217" y="162" text-anchor="middle" fill="#7CC6A4">aprovar</text><text x="1149" y="330" text-anchor="middle" fill="#F07A5F">recusar</text></g>
+</g>
+</svg>

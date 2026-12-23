@@ -1,0 +1,41 @@
+{
+  "id": "ti/ordens-de-servico",
+  "nome": "Ordens de serviço",
+  "categoria": "TI",
+  "problema": "Acompanhar execução técnica",
+  "campos": [
+    {
+      "nome": "Equipamento",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Serviço",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Prazo",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Planejador",
+    "Técnico",
+    "Solicitante"
+  ],
+  "saida": "Serviço aceito",
+  "fontes": [
+    "P01",
+    "R10"
+  ],
+  "exemplo": {
+    "Equipamento": "Equipamento DEMO-1",
+    "Serviço": "Serviço DEMO-2",
+    "Prazo": "2027-02-03"
+  }
+}

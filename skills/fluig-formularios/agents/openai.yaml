@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Formulários e mobile"
+  short_description: "TOTVS Fluig — Formulários e mobile"
+  default_prompt: "Use $fluig-formularios para criar e revisar HTML, JS, Style Guide, eventos de formulário, zoom e tabelas pai-filho no Fluig e My Fluig."

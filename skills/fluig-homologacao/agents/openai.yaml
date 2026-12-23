@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Homologação funcional"
+  short_description: "Planejar aceite em servidor e registrar evidências"
+  default_prompt: "Use $fluig-homologacao para preparar o aceite de uma solicitação nova e outra já em andamento."

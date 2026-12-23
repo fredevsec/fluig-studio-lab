@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Documentos e GED"
+  short_description: "TOTVS Fluig — Documentos e GED"
+  default_prompt: "Use $fluig-ged para definir publicação, versionamento, aprovação, validade, Lista Mestra e anexos no ECM/GED do Fluig."

@@ -1,0 +1,70 @@
+{"id": "R01", "category": "Material técnico oficial", "title": "Agent Skills oficiais do Fluig; ler SKILL.md e arquivos relacionados, revisar antes de incorporar ao agente", "source_ids": ["R01"], "status": "ANALYZED", "path": "knowledge/fichas/R01.md"}
+{"id": "R02", "category": "Material técnico oficial", "title": "Coleção fluig-samples", "source_ids": ["R02"], "status": "ANALYZED", "path": "knowledge/fichas/R02.md"}
+{"id": "R03", "category": "Material técnico oficial", "title": "Workflow solicitação de compra, formulário e lógica", "source_ids": ["R03", "X01"], "status": "ANALYZED", "path": "knowledge/fichas/R03.md"}
+{"id": "R04", "category": "Treinamento", "title": "Treinamento de workflows integrados ao ERP", "source_ids": ["R04"], "status": "ANALYZED", "path": "knowledge/fichas/R04.md"}
+{"id": "R05", "category": "Treinamento", "title": "Treinamento de desenvolvimento de portais", "source_ids": ["R05"], "status": "ANALYZED", "path": "knowledge/fichas/R05.md"}
+{"id": "R06", "category": "Treinamento", "title": "Plataforma Expert", "source_ids": ["R06"], "status": "ANALYZED", "path": "knowledge/fichas/R06.md"}
+{"id": "R07", "category": "Material técnico oficial", "title": "Angular + PO UI", "source_ids": ["R07"], "status": "ANALYZED", "path": "knowledge/fichas/R07.md"}
+{"id": "R08", "category": "Material técnico oficial", "title": "Widget para iniciar processo", "source_ids": ["R08"], "status": "ANALYZED", "path": "knowledge/fichas/R08.md"}
+{"id": "R09", "category": "Material técnico oficial", "title": "Força de vendas", "source_ids": ["R09"], "status": "ANALYZED", "path": "knowledge/fichas/R09.md"}
+{"id": "R10", "category": "Material técnico oficial", "title": "Help Desk", "source_ids": ["R10"], "status": "ANALYZED", "path": "knowledge/fichas/R10.md"}
+{"id": "R11", "category": "Treinamento", "title": "Treinamento de portais integrados", "source_ids": ["R11"], "status": "ANALYZED", "path": "knowledge/fichas/R11.md"}
+{"id": "R12", "category": "Treinamento", "title": "Treinamentos Academy", "source_ids": ["R12"], "status": "ANALYZED", "path": "knowledge/fichas/R12.md"}
+{"id": "R13", "category": "Material técnico oficial", "title": "Compartilhe seu projeto", "source_ids": ["R13"], "status": "ANALYZED", "path": "knowledge/fichas/R13.md"}
+{"id": "R14", "category": "Treinamento", "title": "Treinamentos Analytics by GoodData", "source_ids": ["R14"], "status": "ANALYZED", "path": "knowledge/fichas/R14.md"}
+{"id": "R15", "category": "Material técnico oficial", "title": "Exemplos avançados de processos — repositório/pasta de solicitação de compra RM", "source_ids": ["R15", "R16"], "status": "ANALYZED", "path": "knowledge/fichas/R15.md"}
+{"id": "R17", "category": "Comunidade", "title": "Workflows, formulários e datasets", "source_ids": ["R17"], "status": "ANALYZED", "path": "knowledge/fichas/R17.md"}
+{"id": "R18", "category": "Comunidade", "title": "Exemplos Fluig / compras; confirmar conteúdo", "source_ids": ["R18"], "status": "ANALYZED", "path": "knowledge/fichas/R18.md"}
+{"id": "R19", "category": "Comunidade", "title": "Fluig CLI; estudar código/documentação offline", "source_ids": ["R19"], "status": "ANALYZED", "path": "knowledge/fichas/R19.md"}
+{"id": "R20", "category": "Comunidade", "title": "Extensão VS Code e estrutura de projetos", "source_ids": ["R20"], "status": "ANALYZED", "path": "knowledge/fichas/R20.md"}
+{"id": "R21", "category": "Comunidade", "title": "Fluig life hacks — widgets e Style Guide", "source_ids": ["R21"], "status": "ANALYZED", "path": "knowledge/fichas/R21.md"}
+{"id": "R22", "category": "Referência técnica", "title": "Kit Fluig — guia e referências", "source_ids": ["R22"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/R22.md"}
+{"id": "D01", "category": "Descoberta", "title": "Organização Fluig no GitHub", "source_ids": ["D01"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D01.md"}
+{"id": "D02", "category": "Descoberta", "title": "Organização TOTVS no GitHub", "source_ids": ["D02"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D02.md"}
+{"id": "D03", "category": "Descoberta", "title": "Git oficial Fluig", "source_ids": ["D03"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D03.md"}
+{"id": "D04", "category": "Descoberta", "title": "Catálogo de exemplos no Git Fluig", "source_ids": ["D04"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D04.md"}
+{"id": "D05", "category": "Descoberta", "title": "TOTVS Developer Network", "source_ids": ["D05"], "status": "BLOCKED", "path": "knowledge/fichas/D05.md"}
+{"id": "D06", "category": "Descoberta", "title": "Central de Atendimento TOTVS", "source_ids": ["D06"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D06.md"}
+{"id": "D07", "category": "Descoberta", "title": "GitHub Topics: fluig", "source_ids": ["D07"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D07.md"}
+{"id": "D08", "category": "Descoberta", "title": "GitHub Topics: totvs-fluig", "source_ids": ["D08"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D08.md"}
+{"id": "D09", "category": "Descoberta", "title": "Codelabs TOTVS Fluig", "source_ids": ["D09"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/D09.md"}
+{"id": "P01", "category": "Publicação", "title": "Performance 360 / ordens de serviço", "source_ids": ["P01"], "status": "DOWNLOADED", "path": "knowledge/fichas/P01.md"}
+{"id": "P02", "category": "Publicação", "title": "Licenças ambientais e vencimentos", "source_ids": ["P02"], "status": "BLOCKED", "path": "knowledge/fichas/P02.md"}
+{"id": "P03", "category": "Publicação", "title": "Aprovação de projetos Brasil–China", "source_ids": ["P03"], "status": "DOWNLOADED", "path": "knowledge/fichas/P03.md"}
+{"id": "P04", "category": "Publicação", "title": "Gestão documental e projetos de engenharia", "source_ids": ["P04"], "status": "REJECTED", "path": "knowledge/fichas/P04.md"}
+{"id": "P05", "category": "Publicação", "title": "Automação e integração de sistemas", "source_ids": ["P05"], "status": "DOWNLOADED", "path": "knowledge/fichas/P05.md"}
+{"id": "P06", "category": "Publicação", "title": "Compras e orçamento", "source_ids": ["P06"], "status": "DOWNLOADED", "path": "knowledge/fichas/P06.md"}
+{"id": "P07", "category": "Publicação", "title": "Gestão operacional / RM; possível duplicata de P06", "source_ids": ["P07"], "status": "BLOCKED", "path": "knowledge/fichas/P07.md"}
+{"id": "P08", "category": "Publicação", "title": "Portal e chamados", "source_ids": ["P08"], "status": "BLOCKED", "path": "knowledge/fichas/P08.md"}
+{"id": "P09", "category": "Publicação", "title": "Não conformidades (RNC) e bolsas de estudos / reembolsos", "source_ids": ["P09"], "status": "BLOCKED", "path": "knowledge/fichas/P09.md"}
+{"id": "P10", "category": "Publicação", "title": "Pagamento a prestadores internacionais", "source_ids": ["P10"], "status": "BLOCKED", "path": "knowledge/fichas/P10.md"}
+{"id": "C01", "category": "Case", "title": "Portal de clientes, Angular, PO UI, datasets e Protheus", "source_ids": ["C01"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C01.md"}
+{"id": "C02", "category": "Case", "title": "Revisão e aprovação de POPs", "source_ids": ["C02"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C02.md"}
+{"id": "C03", "category": "Case", "title": "Logística terrestre e carregamento", "source_ids": ["C03"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C03.md"}
+{"id": "C04", "category": "Case", "title": "Horas extras e ADP", "source_ids": ["C04"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C04.md"}
+{"id": "C05", "category": "Case", "title": "Cadastro de fornecedores e aprovação fiscal/contábil", "source_ids": ["C05"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C05.md"}
+{"id": "C06", "category": "Case", "title": "Garantia de peças", "source_ids": ["C06"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C06.md"}
+{"id": "C07", "category": "Case", "title": "Compras, contas a pagar e WinThor", "source_ids": ["C07"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C07.md"}
+{"id": "C08", "category": "Case", "title": "Desligamentos, vagas e RH", "source_ids": ["C08"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C08.md"}
+{"id": "C09", "category": "Case", "title": "Checklists operacionais e gestão de equipes", "source_ids": ["C09"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C09.md"}
+{"id": "C10", "category": "Case", "title": "Agendamento de entregas", "source_ids": ["C10"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C10.md"}
+{"id": "C11", "category": "Case", "title": "Requisição de compras e pedidos", "source_ids": ["C11"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C11.md"}
+{"id": "C12", "category": "Case", "title": "Documentos, suprimentos e chamados", "source_ids": ["C12"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C12.md"}
+{"id": "C13", "category": "Case", "title": "Automação de RH", "source_ids": ["C13"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C13.md"}
+{"id": "C14", "category": "Case", "title": "Gestão comercial e visitas", "source_ids": ["C14"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C14.md"}
+{"id": "C15", "category": "Case", "title": "Fiscal, financeiro e gestão documental", "source_ids": ["C15"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C15.md"}
+{"id": "C16", "category": "Case", "title": "Integração de lojas e franquias", "source_ids": ["C16"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C16.md"}
+{"id": "C17", "category": "Case", "title": "Intranet e colaboração em projetos", "source_ids": ["C17"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C17.md"}
+{"id": "C18", "category": "Case", "title": "Documentos, projetos e equipes", "source_ids": ["C18"], "status": "BLOCKED", "path": "knowledge/fichas/C18.md"}
+{"id": "C19", "category": "Case", "title": "Integração comercial Protheus, RD Station e IA", "source_ids": ["C19"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C19.md"}
+{"id": "C20", "category": "Case", "title": "Recebimento, transferências e RH", "source_ids": ["C20"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C20.md"}
+{"id": "C21", "category": "Case", "title": "Chamados TI, RH e call center", "source_ids": ["C21"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/C21.md"}
+{"id": "M01", "category": "Manual", "title": "Envio de notas fiscais", "source_ids": ["M01"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/M01.md"}
+{"id": "M02", "category": "Manual", "title": "Utilização do portal", "source_ids": ["M02"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/M02.md"}
+{"id": "M03", "category": "Manual", "title": "Comprovantes de pagamento", "source_ids": ["M03"], "status": "REFERENCE_ONLY", "path": "knowledge/fichas/M03.md"}
+{"id": "E01", "category": "Contratação", "title": "Desenvolvimento SGEE e AGOS", "source_ids": ["E01"], "status": "BLOCKED", "path": "knowledge/fichas/E01.md"}
+{"id": "E02", "category": "Contratação", "title": "Apropriação de custos", "source_ids": ["E02"], "status": "BLOCKED", "path": "knowledge/fichas/E02.md"}
+{"id": "E03", "category": "Contratação", "title": "Cargos, salários e carreiras", "source_ids": ["E03"], "status": "DOWNLOADED", "path": "knowledge/fichas/E03.md"}
+{"id": "E04", "category": "Contratação", "title": "Fábrica de software Fluig", "source_ids": ["E04"], "status": "PENDING", "path": "knowledge/fichas/E04.md"}
+{"id": "X02", "category": "Material técnico oficial", "title": "Processo ES6", "source_ids": ["X02"], "status": "ANALYZED", "path": "knowledge/fichas/X02.md"}
+{"id": "X03", "category": "Material técnico oficial", "title": "Processo com IA", "source_ids": ["X03"], "status": "ANALYZED", "path": "knowledge/fichas/X03.md"}

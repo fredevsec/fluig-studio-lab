@@ -1,0 +1,47 @@
+{
+  "id": "portais/portal-de-notas-fiscais",
+  "nome": "Portal de notas fiscais",
+  "categoria": "Portais",
+  "problema": "Conferir nota enviada",
+  "campos": [
+    {
+      "nome": "Fornecedor",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Número",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Série",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Valor",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Fiscal",
+    "Financeiro"
+  ],
+  "saida": "Nota recebida",
+  "fontes": [
+    "M01",
+    "M02"
+  ],
+  "exemplo": {
+    "Fornecedor": "Fornecedor DEMO-1",
+    "Número": "Número DEMO-2",
+    "Série": "Série DEMO-3",
+    "Valor": "8"
+  }
+}

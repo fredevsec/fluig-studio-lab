@@ -1,0 +1,40 @@
+{
+  "id": "financeiro/reembolsos",
+  "nome": "Reembolsos",
+  "categoria": "Financeiro",
+  "problema": "Conferir despesas individuais",
+  "campos": [
+    {
+      "nome": "Despesa",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Valor",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    },
+    {
+      "nome": "Comprovante",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Gestor",
+    "Financeiro"
+  ],
+  "saida": "Reembolso validado",
+  "fontes": [
+    "R12",
+    "M03"
+  ],
+  "exemplo": {
+    "Despesa": "Despesa DEMO-1",
+    "Valor": "4",
+    "Comprovante": "Comprovante DEMO-3"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Integração com TOTVS RM"
+  short_description: "TOTVS Fluig — Integração com TOTVS RM"
+  default_prompt: "Use $fluig-rm para implementar leitura via wsConsultaSQL e escrita via wsDataServer do RM para Fluig, incluindo produtos, funcionários e movimentos."

@@ -1,0 +1,46 @@
+{
+  "id": "fornecedores/homologacao",
+  "nome": "Homologação",
+  "categoria": "Fornecedores",
+  "problema": "Verificar documentação vigente",
+  "campos": [
+    {
+      "nome": "Fornecedor",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Documento",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Validade",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    },
+    {
+      "nome": "Análise",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Qualidade",
+    "Compras"
+  ],
+  "saida": "Fornecedor habilitado",
+  "fontes": [
+    "C05"
+  ],
+  "exemplo": {
+    "Fornecedor": "Fornecedor DEMO-1",
+    "Documento": "Documento DEMO-2",
+    "Validade": "2027-12-31",
+    "Análise": "2027-02-04"
+  }
+}

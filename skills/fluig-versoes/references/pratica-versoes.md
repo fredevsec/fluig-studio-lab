@@ -1,0 +1,7 @@
+## Voyager e compatibilidade de JavaScript
+
+O [artigo da TOTVS de 23/11/2026](https://centraldeatendimento.totvs.com/hc/pt-br/articles/56892742387347-Fluig-Plataforma-DES-Compatibilidade-do-jQuery-no-Fluig-2-0) descreve jQuery 3.7.1 com jQuery Migrate 3.4.1 no Fluig 2.0. O suporte transitório pode ocultar uso de APIs antigas. A mudança anunciada no plugin de compatibilidade não implica remoção do jQuery. Verifique build e bibliotecas no ambiente. Em homologação, inventarie plugins e detecte dependências obsoletas em modal, calendário, zoom, máscara e grid. Evite incluir outra versão do jQuery na página.
+
+## Transportar processo pelo Fluig Studio
+
+Na [transferência entre ambientes](https://centraldeatendimento.totvs.com/hc/pt-br/articles/56862833941139-Fluig-Plataforma-BPM-Importar-e-exportar-processo-para-outro-ambiente), confira o projeto importado, associe a definição local de formulário, mapeie servidor, expediente e pasta de destino. Verifique grupos, datasets, serviços, permissões e mecanismos antes de liberar. Diferencie criação e [atualização do modelo existente](https://centraldeatendimento.totvs.com/hc/pt-br/articles/27664915527063-Fluig-Plataforma-BPM-Como-exportar-processo-com-uma-nova-vers%C3%A3o). A liberação direciona novas solicitações à versão publicada. Não presuma migração automática das instâncias antigas. Registre revisão, versão anterior, processo e formulário no destino. Valide uma abertura, uma solicitação em andamento e a recuperação de erro antes da mudança de ambiente.

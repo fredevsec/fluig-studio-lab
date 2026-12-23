@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Analytics e indicadores"
+  short_description: "TOTVS Fluig — Analytics e indicadores"
+  default_prompt: "Use $fluig-analytics para definir KPIs, SLA, painéis Analytics e monitoramento de processos, prazos e gargalos no Fluig."

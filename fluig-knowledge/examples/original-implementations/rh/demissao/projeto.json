@@ -1,0 +1,40 @@
+{
+  "id": "rh/demissao",
+  "nome": "Demissão",
+  "categoria": "RH",
+  "problema": "Coordenar baixa de vínculo",
+  "campos": [
+    {
+      "nome": "Matrícula",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Saída",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    },
+    {
+      "nome": "Unidade",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "RH",
+    "TI",
+    "Patrimônio"
+  ],
+  "saida": "Desligamento conferido",
+  "fontes": [
+    "C08"
+  ],
+  "exemplo": {
+    "Matrícula": "Matrícula DEMO-1",
+    "Saída": "2027-02-02",
+    "Unidade": "Unidade DEMO-3"
+  }
+}

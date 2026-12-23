@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Versões e IA"
+  short_description: "TOTVS Fluig — Versões e IA"
+  default_prompt: "Use $fluig-versoes para verificar novidades, patches, migração para Voyager, IA e compatibilidade do TOTVS Fluig."

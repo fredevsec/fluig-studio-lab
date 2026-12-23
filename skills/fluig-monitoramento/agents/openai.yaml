@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Monitoramento operacional"
+  short_description: "Acompanhar filas, atrasos e falhas de integração"
+  default_prompt: "Use $fluig-monitoramento para separar atraso de aprovação de falha na gravação do ERP."

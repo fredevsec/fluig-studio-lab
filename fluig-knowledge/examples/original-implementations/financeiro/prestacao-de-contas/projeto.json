@@ -1,0 +1,40 @@
+{
+  "id": "financeiro/prestacao-de-contas",
+  "nome": "Prestação de contas",
+  "categoria": "Financeiro",
+  "problema": "Apurar saldo do adiantamento",
+  "campos": [
+    {
+      "nome": "Viagem",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Adiantamento",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    },
+    {
+      "nome": "Gasto",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Gestor",
+    "Controladoria"
+  ],
+  "saida": "Saldo para acerto",
+  "fontes": [
+    "M03",
+    "R12"
+  ],
+  "exemplo": {
+    "Viagem": "Viagem DEMO-1",
+    "Adiantamento": "250",
+    "Gasto": "6"
+  }
+}

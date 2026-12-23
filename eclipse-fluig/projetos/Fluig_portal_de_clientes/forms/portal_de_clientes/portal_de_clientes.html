@@ -1,0 +1,41 @@
+<html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link type="text/css" rel="stylesheet"
+	href="/style-guide/css/fluig-style-guide.min.css" />
+<script type="text/javascript"
+	src="/portal/resources/js/jquery/jquery.js"></script>
+<script type="text/javascript"
+	src="/portal/resources/js/jquery/jquery-ui.min.js"></script>
+<script type="text/javascript"
+	src="/portal/resources/js/mustache/mustache-min.js"></script>
+<script type="text/javascript"
+	src="/style-guide/js/fluig-style-guide.min.js" charset="utf-8"></script>
+<link rel="stylesheet" type="text/css" href="stylesheet.css">
+<script type="text/javascript" src="/webdesk/vcXMLRPC.js"></script>
+<script type="text/javascript" src="customizado.js"></script>
+<script type="text/javascript" src="beforeSendValidate.js"></script>
+</head><body><div class="fluig-style-guide"><form name="form" role="form">
+<h1 class="title-form-application text-center">Portal de clientes</h1>
+<p class="text-center">Acompanhar pedido da conta</p><div id="aviso" role="alert"></div>
+<section class="panel panel-default borderColor"><div class="panel-heading BkborderColor"><h2 class="panel-title">Solicitante</h2></div><div class="panel-body"><div class="row">
+<div class="col-sm-6 form-group"><label for="nomeSolicitante">Nome</label><input type="text" id="nomeSolicitante" name="nomeSolicitante" class="form-control" readonly maxlength="240"></div>
+<div class="col-sm-6 form-group"><label for="matSolicitante">Usuário Fluig</label><input type="text" id="matSolicitante" name="matSolicitante" class="form-control" readonly maxlength="240"></div>
+<div class="col-sm-6 form-group"><label for="emailSolicitante">E-mail</label><input type="text" id="emailSolicitante" name="emailSolicitante" class="form-control" readonly maxlength="240"></div>
+<div class="col-sm-6 form-group"><label for="idProcesso">Solicitação</label><input type="text" id="idProcesso" name="idProcesso" class="form-control" readonly maxlength="240"></div>
+</div></div></section>
+<section class="panel panel-default borderColor"><div class="panel-heading BkborderColor"><h2 class="panel-title">Portal de clientes</h2></div><div class="panel-body"><div class="row">
+<div class="col-sm-6 form-group"><label for="cliente">Cliente</label><input type="text" id="cliente" name="cliente" class="form-control"  maxlength="240"></div>
+<div class="col-sm-6 form-group"><label for="pedido">Pedido</label><input type="text" id="pedido" name="pedido" class="form-control"  maxlength="240"></div>
+<div class="col-sm-6 form-group"><label for="consulta">Consulta</label><input type="text" id="consulta" name="consulta" class="form-control"  maxlength="240"></div>
+<div class="col-xs-12"><output id="resumo" aria-live="polite"></output></div>
+</div></div></section>
+<section class="panel panel-default borderColor"><div class="panel-heading BkborderColor"><h2 class="panel-title">Atendimento • Verificar conta</h2></div><div class="panel-body"><div class="row">
+<div class="col-sm-6 form-group"><label for="decisao_7">Decisão</label><select id="decisao_7" name="decisao_7" class="form-control" ><option value="">Selecione</option><option value="aprovar">Aprovar</option><option value="devolver">Devolver para correção</option><option value="recusar">Recusar</option></select></div>
+<div class="col-sm-6 form-group"><label for="motivo_7">Justificativa de devolução ou recusa</label><textarea id="motivo_7" name="motivo_7" class="form-control"  rows="3" maxlength="1000"></textarea></div>
+</div></div></section>
+<section class="panel panel-default borderColor"><div class="panel-heading BkborderColor"><h2 class="panel-title">Comercial • Conferir pedido</h2></div><div class="panel-body"><div class="row">
+<div class="col-sm-6 form-group"><label for="decisao_9">Decisão</label><select id="decisao_9" name="decisao_9" class="form-control" ><option value="">Selecione</option><option value="aprovar">Aprovar</option><option value="devolver">Devolver para correção</option><option value="recusar">Recusar</option></select></div>
+<div class="col-sm-6 form-group"><label for="motivo_9">Justificativa de devolução ou recusa</label><textarea id="motivo_9" name="motivo_9" class="form-control"  rows="3" maxlength="1000"></textarea></div>
+</div></div></section>
+</form></div></body></html>

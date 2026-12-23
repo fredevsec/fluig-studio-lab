@@ -1,0 +1,39 @@
+{
+  "id": "fornecedores/cadastro-de-fornecedores",
+  "nome": "Cadastro de fornecedores",
+  "categoria": "Fornecedores",
+  "problema": "Consolidar identificação do parceiro",
+  "campos": [
+    {
+      "nome": "Código",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Empresa",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Categoria",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Fiscal",
+    "Contabilidade"
+  ],
+  "saida": "Fornecedor cadastrado",
+  "fontes": [
+    "C05"
+  ],
+  "exemplo": {
+    "Código": "Código DEMO-1",
+    "Empresa": "Empresa DEMO-2",
+    "Categoria": "Categoria DEMO-3"
+  }
+}

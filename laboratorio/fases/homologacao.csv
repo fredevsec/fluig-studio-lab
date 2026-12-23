@@ -1,0 +1,24 @@
+Caso;Fase;Preparação e ação;Resultado esperado proposto;Estado;Evidência;Responsável;Build
+B01;6;Alterar valor aprovado e reenviar;Decisão antiga preservada no histórico sem liberar a nova revisão;Pendente;;;
+B02;6;Retornar o mesmo ramo duas vezes;Aguardar o outro ramo da rodada atual;Pendente;;;
+B03;6;Simular perda da resposta após gravação em ERP de teste;Conciliar uma única operação;Pendente;;;
+F01;7;Remover linha intermediária e reabrir;Total corresponde somente às linhas existentes;Pendente;;;
+F02;7;Alternar filial A B A com resposta tardia;Apenas a última consulta preenche a tela;Pendente;;;
+F03;7;Editar offline e alterar revisão no servidor antes de reconectar;Conflito visível sem sobrescrever a revisão;Pendente;;;
+G01;8;Reprovar versão pendente e tentar distribuí-la;Distribuição da versão reprovada bloqueada;Pendente;;;
+G02;8;Revogar acesso e abrir link salvo com conta de teste;Download negado;Pendente;;;
+G03;8;Entrar com dois vínculos válidos;Escolher somente entre vínculos permitidos;Pendente;;;
+W01;9;Abrir dois widgets com filtros distintos;Resultados e eventos isolados;Pendente;;;
+W02;9;Carregar página pública com consulta restrita;Sem exposição de dados do usuário anterior;Pendente;;;
+W03;9;Cruzar três propostas e dois pedidos de uma solicitação;Contagem única no painel após atualização;Pendente;;;
+H01;10;Conferir pacote e versões do editor e servidor;Dependências e credenciais por ambiente conferidas sem registrar segredos;Pendente;;;
+H02;10;Abrir solicitação anterior e outra nova após publicação;Versões de processo e formulário e campos comparados ao esperado;Pendente;;;
+H03;10;Ensaiar retorno ao pacote anterior e conciliar ERP;Sem perda de vínculo ou duplicação de movimento;Pendente;;;
+A01;2;Movimentar tarefa de teste com sequência já superada;Recarregar a tarefa sem nova movimentação;Pendente;;;
+D01;3;Conferir chave e tipo de chapa com zero inicial e duas coligadas;Preservar zeros e retornar apenas o vínculo selecionado e autorizado;Pendente;;;
+D02;4;Paginar consulta filtrada por empresa e repetir sincronização com exclusão;Sem itens repetidos nem reaparecimento da linha excluída;Pendente;;;
+P01;5;Revisar logs e cache offline após falha e troca de usuário;Sem credenciais ou dados pessoais de outra sessão;Pendente;;;
+B04;6;Movimentar em bloco com devolução e troca de executor;Cada registro é validado isoladamente e mantém a autoria original;Pendente;;;
+B05;6;Cancelar durante aprovação e verificar tarefas e integração;Sem tarefas indevidas ou novo envio ao ERP após cancelamento;Pendente;;;
+F04;7;Abrir Férias com vínculo ausente e conferir campos do retorno no caso válido;Sem vínculo o envio é bloqueado e com vínculo os campos pactuados inclusive email são conferidos;Pendente;;;
+H04;10;Medir tempo e erros sob volume acordado e reiniciar serviço de teste durante conciliação;Atender limites pactuados e recuperar operações pendentes sem duplicar;Pendente;;;

@@ -1,0 +1,41 @@
+{
+  "id": "financeiro/contas-a-pagar",
+  "nome": "Contas a pagar",
+  "categoria": "Financeiro",
+  "problema": "Evitar títulos duplicados",
+  "campos": [
+    {
+      "nome": "Título",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Valor",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    },
+    {
+      "nome": "Vencimento",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Fiscal",
+    "Financeiro",
+    "Tesouraria"
+  ],
+  "saida": "Título liberado",
+  "fontes": [
+    "C07",
+    "R15"
+  ],
+  "exemplo": {
+    "Título": "Título DEMO-1",
+    "Valor": "4",
+    "Vencimento": "2027-02-03"
+  }
+}

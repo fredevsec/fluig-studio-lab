@@ -1,0 +1,223 @@
+{
+  "financeiro/contas-a-pagar": {
+    "Título": "Título DEMO-1",
+    "Valor": "4",
+    "Vencimento": "2027-02-03"
+  },
+  "financeiro/reembolsos": {
+    "Despesa": "Despesa DEMO-1",
+    "Valor": "4",
+    "Comprovante": "Comprovante DEMO-3"
+  },
+  "financeiro/prestacao-de-contas": {
+    "Viagem": "Viagem DEMO-1",
+    "Adiantamento": "250",
+    "Gasto": "6"
+  },
+  "compras/solicitacao-de-compras": {
+    "Produto": "Produto DEMO-1",
+    "Quantidade": "4",
+    "Centro de custo": "Centro de custo DEMO-3",
+    "Justificativa": "Justificativa DEMO-4"
+  },
+  "compras/cotacao": {
+    "Item": "Item DEMO-1",
+    "Quantidade": "4",
+    "Fornecedor A": "Fornecedor A DEMO-3",
+    "Unitário A": "8",
+    "Fornecedor B": "Fornecedor B DEMO-5",
+    "Unitário B": "12"
+  },
+  "compras/aprovacao-de-compras": {
+    "Requisição": "Requisição DEMO-1",
+    "Proposta": "Proposta DEMO-2",
+    "Total": "6",
+    "ERP": "RM"
+  },
+  "rh/admissao": {
+    "Candidato fictício": "Candidato fictício DEMO-1",
+    "Cargo": "Cargo DEMO-2",
+    "Início": "2027-02-03"
+  },
+  "rh/demissao": {
+    "Matrícula": "Matrícula DEMO-1",
+    "Saída": "2027-02-02",
+    "Unidade": "Unidade DEMO-3"
+  },
+  "rh/ferias": {
+    "Nome": "Pessoa Exemplo",
+    "Chapa": "0007",
+    "E-mail": "teste@example.invalid",
+    "Filial": "F01",
+    "Início": "2027-02-05",
+    "Fim": "2027-02-06",
+    "Substituto": "Substituto DEMO-7"
+  },
+  "rh/horas-extras": {
+    "Data": "2027-02-01",
+    "Horas": "4",
+    "Motivo": "Motivo DEMO-3"
+  },
+  "comercial/cadastro-de-clientes": {
+    "Código": "Código DEMO-1",
+    "Empresa": "Empresa DEMO-2",
+    "Segmento": "Segmento DEMO-3"
+  },
+  "comercial/pedidos": {
+    "Cliente": "Cliente DEMO-1",
+    "Produto": "Produto DEMO-2",
+    "Quantidade": "6",
+    "Preço": "8"
+  },
+  "comercial/crm": {
+    "Oportunidade": "Oportunidade DEMO-1",
+    "Conta": "Conta DEMO-2",
+    "Receita prevista": "6",
+    "Próximo contato": "2027-02-04"
+  },
+  "fornecedores/cadastro-de-fornecedores": {
+    "Código": "Código DEMO-1",
+    "Empresa": "Empresa DEMO-2",
+    "Categoria": "Categoria DEMO-3"
+  },
+  "fornecedores/homologacao": {
+    "Fornecedor": "Fornecedor DEMO-1",
+    "Documento": "Documento DEMO-2",
+    "Validade": "2027-12-31",
+    "Análise": "2027-02-04"
+  },
+  "fornecedores/avaliacao": {
+    "Fornecedor": "Fornecedor DEMO-1",
+    "Entrega": "Entrega DEMO-2",
+    "Nota": "6",
+    "Parecer": "Parecer DEMO-4"
+  },
+  "qualidade/nao-conformidades": {
+    "Desvio": "Desvio DEMO-1",
+    "Causa": "Causa DEMO-2",
+    "Ação corretiva": "Ação corretiva DEMO-3",
+    "Prazo": "2027-02-04"
+  },
+  "qualidade/pops": {
+    "Procedimento": "Procedimento DEMO-1",
+    "Revisão": "4",
+    "Alteração": "Alteração DEMO-3"
+  },
+  "qualidade/auditorias": {
+    "Área": "Área DEMO-1",
+    "Controle": "Controle DEMO-2",
+    "Evidência": "Evidência DEMO-3",
+    "Data": "2027-02-04"
+  },
+  "logistica/estoque": {
+    "Item": "Item DEMO-1",
+    "Armazém": "Armazém DEMO-2",
+    "Saldo": "30",
+    "Retirada": "8"
+  },
+  "logistica/expedicao": {
+    "Pedido": "Pedido DEMO-1",
+    "Doca": "Doca DEMO-2",
+    "Volumes": "6",
+    "Data": "2027-02-04"
+  },
+  "logistica/transporte": {
+    "Carga": "Carga DEMO-1",
+    "Origem": "Origem DEMO-2",
+    "Destino": "Destino DEMO-3",
+    "Previsão": "2027-02-04"
+  },
+  "juridico/gestao-de-contratos": {
+    "Contrato": "Contrato DEMO-1",
+    "Parte": "Parte DEMO-2",
+    "Início": "2027-02-03",
+    "Fim": "2027-02-04"
+  },
+  "juridico/aprovacao-de-contratos": {
+    "Contrato": "Contrato DEMO-1",
+    "Versão": "4",
+    "Objeto": "Objeto DEMO-3",
+    "Valor": "8"
+  },
+  "ti/help-desk": {
+    "Serviço": "Serviço DEMO-1",
+    "Sintoma": "Sintoma DEMO-2",
+    "Impacto": "Baixo"
+  },
+  "ti/gestao-de-chamados": {
+    "Chamado": "Chamado DEMO-1",
+    "Equipe": "Equipe DEMO-2",
+    "Solução": "Solução DEMO-3"
+  },
+  "ged/gestao-documental": {
+    "Documento": "Documento DEMO-1",
+    "Pasta": "Pasta DEMO-2",
+    "Versão": "6",
+    "Acesso": "Equipe"
+  },
+  "ged/aprovacoes-documentais": {
+    "Documento": "Documento DEMO-1",
+    "Revisão": "4",
+    "Parecer": "Parecer DEMO-3"
+  },
+  "integracoes/protheus": {
+    "Empresa": "Empresa DEMO-1",
+    "Filial": "F01",
+    "Centro de custo": "Centro de custo DEMO-3"
+  },
+  "integracoes/rm": {
+    "Coligada": "Coligada DEMO-1",
+    "Filial": "F01",
+    "Referência": "Referência DEMO-3",
+    "Total": "8"
+  },
+  "integracoes/datasul": {
+    "Unidade": "Unidade DEMO-1",
+    "Vínculo": "Vínculo DEMO-2",
+    "Nota": "6"
+  },
+  "integracoes/winthor": {
+    "Loja": "Loja DEMO-1",
+    "Título": "Título DEMO-2",
+    "Valor": "6"
+  },
+  "portais/widgets": {
+    "Componente": "Componente DEMO-1",
+    "Público": "Público DEMO-2",
+    "Fonte": "Fonte DEMO-3"
+  },
+  "portais/dashboards": {
+    "Indicador": "Indicador DEMO-1",
+    "Período": "Período DEMO-2",
+    "Realizado": "6",
+    "Meta": "200"
+  },
+  "portais/intranets": {
+    "Título": "Título DEMO-1",
+    "Público": "Público DEMO-2",
+    "Texto": "Texto DEMO-3",
+    "Publicação": "2027-02-04"
+  },
+  "portais/portal-de-clientes": {
+    "Cliente": "Cliente DEMO-1",
+    "Pedido": "Pedido DEMO-2",
+    "Consulta": "Consulta DEMO-3"
+  },
+  "portais/portal-de-notas-fiscais": {
+    "Fornecedor": "Fornecedor DEMO-1",
+    "Número": "Número DEMO-2",
+    "Série": "Série DEMO-3",
+    "Valor": "8"
+  },
+  "comercial/garantias": {
+    "Peça": "Peça DEMO-1",
+    "Série": "Série DEMO-2",
+    "Ocorrência": "2027-02-03",
+    "Validade": "2027-12-31"
+  },
+  "ti/ordens-de-servico": {
+    "Equipamento": "Equipamento DEMO-1",
+    "Serviço": "Serviço DEMO-2",
+    "Prazo": "2027-02-03"
+  }
+}

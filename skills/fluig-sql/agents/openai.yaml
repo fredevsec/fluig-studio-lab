@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · SQL para datasets"
+  short_description: "Modelar consultas parametrizadas e conferir junções"
+  default_prompt: "Use $fluig-sql para verificar por que a junção com itens duplica o total do pedido."

@@ -1,0 +1,47 @@
+{
+  "id": "qualidade/nao-conformidades",
+  "nome": "Não conformidades",
+  "categoria": "Qualidade",
+  "problema": "Tratar desvio e verificar eficácia",
+  "campos": [
+    {
+      "nome": "Desvio",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Causa",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Ação corretiva",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Prazo",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Responsável",
+    "Qualidade"
+  ],
+  "saida": "Desvio tratado",
+  "fontes": [
+    "C09",
+    "R12"
+  ],
+  "exemplo": {
+    "Desvio": "Desvio DEMO-1",
+    "Causa": "Causa DEMO-2",
+    "Ação corretiva": "Ação corretiva DEMO-3",
+    "Prazo": "2027-02-04"
+  }
+}

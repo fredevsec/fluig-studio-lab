@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Arquitetura de soluções"
+  short_description: "Definir fronteiras entre BPM, GED, datasets e ERP"
+  default_prompt: "Use $fluig-arquitetura para desenhar um fluxo de aprovação que grava no ERP e publica um documento."

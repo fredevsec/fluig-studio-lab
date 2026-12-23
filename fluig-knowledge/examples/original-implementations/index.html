@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oficina Fluig • Projetos</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f7;color:#172f41;font:16px/1.5 system-ui;margin:0}
+header{background:#11334a;color:white;padding:18px 5%;display:flex;justify-content:space-between;flex-wrap:wrap}
+main{width:min(1120px,94%);margin:32px auto;display:grid;grid-template-columns:270px 1fr;gap:24px}
+article,aside{background:white;padding:24px;border-radius:14px;border:1px solid #dae3e9}
+aside{align-self:start}h1{line-height:1.2;margin:12px 0}small,strong{color:#07675e}p{color:#486071}
+input,select,button{font:inherit;border-radius:7px;padding:10px;border:1px solid #b7c8d1;color:inherit;background:white;max-width:100%}
+input,select{display:block;width:100%;margin:5px 0 16px}button{cursor:pointer;margin:4px 5px 4px 0}
+button:first-child,button:hover{background:#08685d;color:white}button:last-child:not(:first-child){color:#a12437;background:#fff4f4}
+nav a{display:block;text-decoration:none;color:#284659;padding:10px;border-radius:6px}nav a:hover,nav a[aria-current]{background:#ddf3eb;color:#085948}
+#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:0 18px}
+#flow{padding:14px;background:#edf5fa;border-radius:8px;margin:20px 0}#erro{color:#ab1933}
+@media(max-width:700px){main{display:block}aside{margin-bottom:12px}article,aside{padding:15px}}
+</style>
+<header><b>Oficina Fluig</b><span id="count"></span></header>
+<main><aside><label>Categoria<select id="cat"></select></label><nav></nav>
+<p>Simulação local com dados fictícios. Trocar de projeto reinicia a simulação.</p></aside>
+<article><small id="tag"></small><h1></h1><p id="problem"></p><div id="flow"></div>
+<form><div id="fields"></div><strong id="preview"></strong>
+<label id="why">Motivo da devolução ou recusa<input maxlength="240"></label>
+<div id="erro" role="alert"></div><div id="actions"></div></form>
+<h3>Histórico</h3><ol></ol><button id="reset">Reiniciar exemplo</button> <a id="doc">Ficha e critérios</a></article></main>
+<script src="catalogo.js"></script><script src="motor.js"></script><script>
+const el=q=>document.querySelector(q),cats=[...new Set(projetos.map(x=>x.categoria))]
+let p,s,proximo
+el("#count").textContent=cats.length+" categorias · "+projetos.length+" projetos"
+cats.forEach(c=>el("#cat").add(new Option(c,c)))
+el("#cat").onchange=e=>location.hash=projetos.find(x=>x.categoria===e.target.value).id
+function abrir(){
+ p=projetos.find(x=>x.id===location.hash.slice(1))||projetos[0];s=iniciar(p)
+ if(proximo?.id===p.id)Object.assign(s.dados,proximo.dados)
+ proximo=null
+ el("#cat").value=p.categoria;el("nav").replaceChildren()
+ for(const x of projetos.filter(x=>x.categoria===p.categoria)){
+ const a=document.createElement("a");a.href="#"+x.id;a.textContent=x.nome
+ if(x===p)a.setAttribute("aria-current","page");el("nav").append(a)}
+ el("h1").textContent=p.nome;el("#problem").textContent=p.problema
+ el("#doc").href=p.id+"/README.md";desenhar()
+}
+function desenhar(){
+ const fim=["Concluído","Recusado"].includes(s.status)
+ el("#tag").textContent=p.categoria+" / "+s.status
+ el("#flow").textContent=["Solicitante",...p.papeis].map((x,i)=>i===s.etapa&&!fim?"● "+x:x).join(" → ")
+ el("#fields").replaceChildren();el("#actions").replaceChildren();el("#erro").textContent=""
+ for(const f of p.campos){
+ const l=document.createElement("label"),i=document.createElement(f.opcoes?"select":"input")
+ l.textContent=f.nome+({"$":" (R$)","%":" (0 a 100)"}[f.marca]||"")
+ if(f.opcoes)f.opcoes.forEach(v=>i.add(new Option(v,v)))
+ else{i.type=f.tipo;i.step=f.marca==="$"?"0.01":"1";i.maxLength=240}
+ i.name=f.nome;i.value=s.dados[f.nome];i.disabled=!!s.etapa||fim;i.required=true
+ if(p.nome==="Férias"&&["Nome","Chapa","Filial","E-mail"].includes(f.nome))i.readOnly=true
+ l.append(i);el("#fields").append(l)}
+ el("#why").hidden=!s.etapa||fim;el("#why input").value=""
+ el("#preview").textContent=s.resultado||(!fim&&s.etapa?"Prévia • "+calcular(p,s.dados):"")
+ for(const a of fim?[]:s.etapa?["Aprovar","Devolver","Recusar"]:["Enviar"]){
+ const b=document.createElement("button");b.textContent=a;el("#actions").append(b)}
+ if(s.status==="Concluído"){
+ const d=s.dados
+ function seguir(id,label,dados){
+ const b=document.createElement("button");b.type="button";b.textContent=label
+ b.onclick=()=>{proximo={id:"compras/"+id,dados};location.hash=proximo.id}
+ el("#actions").append(b)}
+ if(p.nome==="Solicitação de compras")seguir("cotacao","Continuar para cotação",{Item:d.Produto,Quantidade:d.Quantidade})
+ if(p.nome==="Cotação"){
+ const a=+d["Unitário A"],b=+d["Unitário B"]
+ if(a===b)el("#erro").textContent="Empate. Defina o critério de desempate antes de encaminhar."
+ else if(Math.min(a,b)*d.Quantidade>=1e8)el("#erro").textContent="Total acima do limite deste exemplo."
+ else seguir("aprovacao-de-compras","Continuar para aprovação",{"Requisição":d.Item,Proposta:d[a<b?"Fornecedor A":"Fornecedor B"],Total:(Math.min(a,b)*d.Quantidade).toFixed(2)})
+ }
+ }
+ el("ol").replaceChildren(...s.historico.map(t=>{const l=document.createElement("li");l.textContent=t;return l}))
+}
+el("form").onsubmit=e=>{e.preventDefault();try{
+ s=mover(p,s,e.submitter.textContent,Object.fromEntries(new FormData(e.target)),el("#why input").value);desenhar()
+}catch(err){el("#erro").textContent=err.message}}
+el("#reset").onclick=abrir;window.onhashchange=abrir;abrir()
+</script></html>

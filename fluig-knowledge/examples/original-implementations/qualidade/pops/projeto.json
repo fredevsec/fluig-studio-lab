@@ -1,0 +1,39 @@
+{
+  "id": "qualidade/pops",
+  "nome": "POPs",
+  "categoria": "Qualidade",
+  "problema": "Controlar revisão de procedimentos",
+  "campos": [
+    {
+      "nome": "Procedimento",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Revisão",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Alteração",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Revisor",
+    "Qualidade"
+  ],
+  "saida": "Revisão vigente",
+  "fontes": [
+    "C02"
+  ],
+  "exemplo": {
+    "Procedimento": "Procedimento DEMO-1",
+    "Revisão": "4",
+    "Alteração": "Alteração DEMO-3"
+  }
+}

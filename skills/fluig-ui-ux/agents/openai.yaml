@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Interface e acessibilidade"
+  short_description: "Melhorar usabilidade e acessibilidade no Fluig"
+  default_prompt: "Use $fluig-ui-ux para revisar a navegação por teclado de uma tabela pai-filho."

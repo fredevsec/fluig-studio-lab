@@ -1,0 +1,41 @@
+# Portfólio de produto
+As fichas detalham escopo e aceite. Estimativas em dias de uma pessoa para um MVP isolado com simulação, sem homologação. Somente protótipos locais foram implementados.
+- Financeiro / [Contas a pagar](../examples/original-implementations/financeiro/contas-a-pagar/README.md) — Evitar títulos duplicados. 6–12 dias.
+- Financeiro / [Reembolsos](../examples/original-implementations/financeiro/reembolsos/README.md) — Conferir despesas individuais. 5–10 dias.
+- Financeiro / [Prestação de contas](../examples/original-implementations/financeiro/prestacao-de-contas/README.md) — Apurar saldo do adiantamento. 5–10 dias.
+- Compras / [Solicitação de compras](../examples/original-implementations/compras/solicitacao-de-compras/README.md) — Justificar necessidade por centro de custo. 6–12 dias.
+- Compras / [Cotação](../examples/original-implementations/compras/cotacao/README.md) — Comparar ofertas equivalentes por item. 8–16 dias.
+- Compras / [Aprovação de compras](../examples/original-implementations/compras/aprovacao-de-compras/README.md) — Registrar decisão de compra. 7–14 dias.
+- RH / [Admissão](../examples/original-implementations/rh/admissao/README.md) — Coordenar integração do colaborador. 6–12 dias.
+- RH / [Demissão](../examples/original-implementations/rh/demissao/README.md) — Coordenar baixa de vínculo. 6–12 dias.
+- RH / [Férias](../examples/original-implementations/rh/ferias/README.md) — Planejar ausência. 9–18 dias.
+- RH / [Horas extras](../examples/original-implementations/rh/horas-extras/README.md) — Autorizar jornada adicional. 5–10 dias.
+- Comercial / [Cadastro de clientes](../examples/original-implementations/comercial/cadastro-de-clientes/README.md) — Evitar cadastros conflitantes. 5–10 dias.
+- Comercial / [Pedidos](../examples/original-implementations/comercial/pedidos/README.md) — Conferir condições de venda. 7–14 dias.
+- Comercial / [CRM](../examples/original-implementations/comercial/crm/README.md) — Acompanhar oportunidades. 6–12 dias.
+- Fornecedores / [Cadastro de fornecedores](../examples/original-implementations/fornecedores/cadastro-de-fornecedores/README.md) — Consolidar identificação do parceiro. 5–10 dias.
+- Fornecedores / [Homologação](../examples/original-implementations/fornecedores/homologacao/README.md) — Verificar documentação vigente. 6–12 dias.
+- Fornecedores / [Avaliação](../examples/original-implementations/fornecedores/avaliacao/README.md) — Registrar desempenho por entrega. 6–12 dias.
+- Qualidade / [Não conformidades](../examples/original-implementations/qualidade/nao-conformidades/README.md) — Tratar desvio e verificar eficácia. 6–12 dias.
+- Qualidade / [POPs](../examples/original-implementations/qualidade/pops/README.md) — Controlar revisão de procedimentos. 5–10 dias.
+- Qualidade / [Auditorias](../examples/original-implementations/qualidade/auditorias/README.md) — Acompanhar evidências de controle. 6–12 dias.
+- Logística / [Estoque](../examples/original-implementations/logistica/estoque/README.md) — Controlar saída de material. 6–12 dias.
+- Logística / [Expedição](../examples/original-implementations/logistica/expedicao/README.md) — Agendar carregamento. 6–12 dias.
+- Logística / [Transporte](../examples/original-implementations/logistica/transporte/README.md) — Acompanhar entrega. 6–12 dias.
+- Jurídico / [Gestão de contratos](../examples/original-implementations/juridico/gestao-de-contratos/README.md) — Controlar vigência. 6–12 dias.
+- Jurídico / [Aprovação de contratos](../examples/original-implementations/juridico/aprovacao-de-contratos/README.md) — Formalizar aceite de minuta. 6–12 dias.
+- TI / [Help Desk](../examples/original-implementations/ti/help-desk/README.md) — Classificar solicitação de suporte. 5–10 dias.
+- TI / [Gestão de chamados](../examples/original-implementations/ti/gestao-de-chamados/README.md) — Verificar solução entregue. 5–10 dias.
+- GED / [Gestão documental](../examples/original-implementations/ged/gestao-documental/README.md) — Classificar documento e controlar acesso. 6–12 dias.
+- GED / [Aprovações documentais](../examples/original-implementations/ged/aprovacoes-documentais/README.md) — Confirmar revisão para publicação. 5–10 dias.
+- Integrações / [Protheus](../examples/original-implementations/integracoes/protheus/README.md) — Consultar centro de custo. 9–18 dias.
+- Integrações / [RM](../examples/original-implementations/integracoes/rm/README.md) — Conferir movimento de compra. 10–20 dias.
+- Integrações / [Datasul](../examples/original-implementations/integracoes/datasul/README.md) — Simular avaliação de experiência. 9–18 dias.
+- Integrações / [WinThor](../examples/original-implementations/integracoes/winthor/README.md) — Simular envio de título. 9–18 dias.
+- Portais / [Widgets](../examples/original-implementations/portais/widgets/README.md) — Planejar componente por público. 9–18 dias.
+- Portais / [Dashboards](../examples/original-implementations/portais/dashboards/README.md) — Medir indicadores por período. 10–20 dias.
+- Portais / [Intranets](../examples/original-implementations/portais/intranets/README.md) — Revisar comunicado interno. 10–20 dias.
+- Portais / [Portal de clientes](../examples/original-implementations/portais/portal-de-clientes/README.md) — Acompanhar pedido da conta. 9–18 dias.
+- Portais / [Portal de notas fiscais](../examples/original-implementations/portais/portal-de-notas-fiscais/README.md) — Conferir nota enviada. 10–20 dias.
+- Comercial / [Garantias](../examples/original-implementations/comercial/garantias/README.md) — Conferir elegibilidade de peça. 6–12 dias.
+- TI / [Ordens de serviço](../examples/original-implementations/ti/ordens-de-servico/README.md) — Acompanhar execução técnica. 6–12 dias.

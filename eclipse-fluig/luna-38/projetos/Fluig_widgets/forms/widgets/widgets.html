@@ -1,0 +1,18 @@
+<html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link type="text/css" rel="stylesheet"
+	href="/style-guide/css/fluig-style-guide.min.css" />
+<script type="text/javascript"
+	src="/portal/resources/js/jquery/jquery.js"></script>
+<script type="text/javascript"
+	src="/portal/resources/js/jquery/jquery-ui.min.js"></script>
+<script type="text/javascript"
+	src="/portal/resources/js/mustache/mustache-min.js"></script>
+<script type="text/javascript"
+	src="/style-guide/js/fluig-style-guide.min.js" charset="utf-8"></script>
+<link rel="stylesheet" type="text/css" href="stylesheet.css">
+<script type="text/javascript" src="/webdesk/vcXMLRPC.js"></script>
+<script type="text/javascript" src="customizado.js"></script>
+<script type="text/javascript" src="beforeSendValidate.js"></script>
+</head><body><div class="fluig-style-guide"><form id="pedido" name="form" role="form"><header><span>PORTAIS</span><h1>Widgets</h1><p id="fase"></p></header><div id="aviso" role="alert"></div><section ><h2>Solicitante</h2><div class="grade"><div ><label for="nomeSolicitante">Nome</label><input type="text" id="nomeSolicitante" name="nomeSolicitante" class="form-control" readonly maxlength="240"></div><div ><label for="matSolicitante">Usuário Fluig</label><input type="text" id="matSolicitante" name="matSolicitante" class="form-control" readonly maxlength="240"></div><div ><label for="emailSolicitante">E-mail</label><input type="text" id="emailSolicitante" name="emailSolicitante" class="form-control" readonly maxlength="240"></div><div ><label for="idProcesso">Solicitação</label><input type="text" id="idProcesso" name="idProcesso" class="form-control" readonly maxlength="240"></div></div></section><section ><h2>Dados da solicitação</h2><div class="grade"><div ><label for="componente">Componente</label><input type="text" id="componente" name="componente" class="form-control"  maxlength="240"></div><div ><label for="publico">Público</label><input type="text" id="publico" name="publico" class="form-control"  maxlength="240"></div><div ><label for="fonte">Fonte</label><input type="text" id="fonte" name="fonte" class="form-control"  maxlength="240"></div></div></section><output id="resumo" aria-live="polite"></output><section id="etapa_7"><h2>Editor • Definir componente</h2><div class="grade"><div ><label for="decisao_7">Decisão</label><select id="decisao_7" name="decisao_7" class="form-control" ><option value="">Selecione</option><option value="aprovar">Aprovar</option><option value="devolver">Devolver para correção</option><option value="recusar">Recusar</option></select></div><div ><label for="motivo_7">Justificativa de devolução ou recusa</label><textarea id="motivo_7" name="motivo_7" class="form-control"  rows="3" maxlength="1000"></textarea></div></div></section><section id="etapa_9"><h2>Administrador • Validar público</h2><div class="grade"><div ><label for="decisao_9">Decisão</label><select id="decisao_9" name="decisao_9" class="form-control" ><option value="">Selecione</option><option value="aprovar">Aprovar</option><option value="devolver">Devolver para correção</option><option value="recusar">Recusar</option></select></div><div ><label for="motivo_9">Justificativa de devolução ou recusa</label><textarea id="motivo_9" name="motivo_9" class="form-control"  rows="3" maxlength="1000"></textarea></div></div></section><textarea id="historicoCorrecoes" name="historicoCorrecoes" hidden readonly></textarea><section id="historico"><h2>Devoluções anteriores</h2><pre id="memoria"></pre></section><footer>Fluxo interno de análise. A conclusão não executa operações em sistemas externos.</footer></form></div></body></html>

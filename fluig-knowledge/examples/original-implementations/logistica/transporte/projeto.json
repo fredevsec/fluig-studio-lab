@@ -1,0 +1,46 @@
+{
+  "id": "logistica/transporte",
+  "nome": "Transporte",
+  "categoria": "Logística",
+  "problema": "Acompanhar entrega",
+  "campos": [
+    {
+      "nome": "Carga",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Origem",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Destino",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Previsão",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Transportadora",
+    "Recebedor"
+  ],
+  "saida": "Entrega confirmada",
+  "fontes": [
+    "C03"
+  ],
+  "exemplo": {
+    "Carga": "Carga DEMO-1",
+    "Origem": "Origem DEMO-2",
+    "Destino": "Destino DEMO-3",
+    "Previsão": "2027-02-04"
+  }
+}

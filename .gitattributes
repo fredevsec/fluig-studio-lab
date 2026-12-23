@@ -1,0 +1,4 @@
+# Preserva os bytes: hashes, ZIPs e .metadata do Studio dependem disso
+* -text
+*.process linguist-generated=true
+*.html diff=html

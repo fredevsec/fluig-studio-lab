@@ -1,0 +1,984 @@
+[
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/atendimento-chamados/workflow/diagrams/atendimento_chamados.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "atendimento-chamados/workflow/diagrams/atendimento_chamados.process",
+    "processo": "atendimento_chamados",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task5",
+        "name": "Atender",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task7",
+        "name": "Aprovar",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent9",
+        "name": "Fim",
+        "type": "60"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "task5"
+      ],
+      [
+        "task5",
+        "task7"
+      ],
+      [
+        "task7",
+        "endevent9"
+      ],
+      [
+        "task7",
+        "endevent9"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [
+      [
+        "annotationtask13",
+        "startevent4"
+      ],
+      [
+        "annotationtask15",
+        "endevent9"
+      ]
+    ],
+    "alertas": []
+  },
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/atendimento-chamados/workflow/diagrams/pesquisa_satisfacao.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "atendimento-chamados/workflow/diagrams/pesquisa_satisfacao.process",
+    "processo": "pesquisa_satisfacao",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent1",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "usertask2",
+        "name": "Responder Pesquisa de Satisfação",
+        "type": "81",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endterminate3",
+        "name": "Fim",
+        "type": "68"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent1",
+        "usertask2"
+      ],
+      [
+        "usertask2",
+        "endterminate3"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/atualizacao-pedido-venda-protheus/workflow/diagrams/atualizacao_pedido_venda.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "atualizacao-pedido-venda-protheus/workflow/diagrams/atualizacao_pedido_venda.process",
+    "processo": "atualizacao_pedido_venda",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task5",
+        "name": "Aprovar alteração pedido",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask11",
+        "name": "Integração",
+        "type": "82",
+        "scriptFileName": "atualizacao_pedido_venda.servicetask11.js",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent14",
+        "name": "Fim",
+        "type": "60"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent16",
+        "name": "Fim",
+        "type": "60"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task18",
+        "name": "Tratar situação",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnIntermediateEvent",
+        "id": "intermediateerror19",
+        "name": "Intermediário",
+        "type": "43"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "task5"
+      ],
+      [
+        "servicetask11",
+        "endevent16"
+      ],
+      [
+        "intermediateerror19",
+        "task18"
+      ],
+      [
+        "task18",
+        "servicetask11"
+      ],
+      [
+        "task5",
+        "servicetask11"
+      ],
+      [
+        "task5",
+        "endevent14"
+      ],
+      [
+        "task5",
+        "servicetask11"
+      ]
+    ],
+    "eventos_anexados": [
+      [
+        "servicetask11",
+        "intermediateerror19"
+      ]
+    ],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/cadastro-centro-custos-rm/workflow/diagrams/cadastro_centro_custo.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "cadastro-centro-custos-rm/workflow/diagrams/cadastro_centro_custo.process",
+    "processo": "cadastro_centro_custo",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task5",
+        "name": "Cadastrar Centro de Custo",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask10",
+        "name": "Criar centro de custo",
+        "type": "82",
+        "scriptFileName": "cadastro_centro_custo.servicetask10.js",
+        "executionAttempts": "0",
+        "serviceName": "wsDataServer"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endcancel13",
+        "name": "Reprovar criação de centro de custo",
+        "type": "65"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endterminate14",
+        "name": "Criar centro de custo",
+        "type": "68"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "task5"
+      ],
+      [
+        "task5",
+        "endcancel13"
+      ],
+      [
+        "task5",
+        "servicetask10"
+      ],
+      [
+        "servicetask10",
+        "endterminate14"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [
+      [
+        "annotationtask15",
+        "endcancel13"
+      ],
+      [
+        "annotationtask17",
+        "endterminate14"
+      ]
+    ],
+    "alertas": []
+  },
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/cadastro-fornecedor/workflow/diagrams/cadastro_fornecedor.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "cadastro-fornecedor/workflow/diagrams/cadastro_fornecedor.process",
+    "processo": "cadastro_fornecedor",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent2",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask3",
+        "name": "Publicar documentos no GED",
+        "type": "82",
+        "scriptFileName": "cadastro_fornecedor.servicetask3.js",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent5",
+        "name": "Fim - Fornecedor cadastrado",
+        "type": "60"
+      },
+      {
+        "classe": "BpmnIntermediateEvent",
+        "id": "intermediateerror7",
+        "name": "Intermediário",
+        "type": "43"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task8",
+        "name": "Erro ao publicar documentos",
+        "type": "80",
+        "executionAttempts": "0"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent2",
+        "servicetask3"
+      ],
+      [
+        "servicetask3",
+        "endevent5"
+      ],
+      [
+        "intermediateerror7",
+        "task8"
+      ],
+      [
+        "task8",
+        "servicetask3"
+      ]
+    ],
+    "eventos_anexados": [
+      [
+        "servicetask3",
+        "intermediateerror7"
+      ]
+    ],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/integracao-servico/workflow/diagrams/integracao.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "integracao-servico/workflow/diagrams/integracao.process",
+    "processo": "integracao",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent7",
+        "name": "Fim",
+        "type": "60"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask8",
+        "name": "Integração",
+        "type": "82",
+        "scriptFileName": "integracao.servicetask8.js",
+        "serviceName": "Servidor indefinido"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "servicetask8"
+      ],
+      [
+        "servicetask8",
+        "endevent7"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/publicacao-de-documento-iniciando-processo/workflow/diagrams/ciencia_publicacao_documento.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "publicacao-de-documento-iniciando-processo/workflow/diagrams/ciencia_publicacao_documento.process",
+    "processo": "ciencia_publicacao_documento",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task5",
+        "name": "Tomar Ciência",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent9",
+        "name": "Fim",
+        "type": "60"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "task5"
+      ],
+      [
+        "task5",
+        "endevent9"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [
+      [
+        "annotationtask7",
+        "startevent4"
+      ]
+    ],
+    "alertas": []
+  },
+  {
+    "origem": "https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/solicitacao-compra-rm/workflow/diagrams/solicitacao_compra.process?at=f5fa7e57025aa93f8662b922fe6fa02da5bc299d",
+    "arquivo": "solicitacao-compra-rm/workflow/diagrams/solicitacao_compra.process",
+    "processo": "solicitacao_compra",
+    "versao": "1",
+    "formulario": "local",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task5",
+        "name": "Aprovação",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent9",
+        "name": "Fim",
+        "type": "60"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent13",
+        "name": "Reprovado",
+        "type": "60"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask18",
+        "name": "Integrar solicitação de compra",
+        "type": "82",
+        "scriptFileName": "solicitacao_compra.servicetask18.js",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnIntermediateEvent",
+        "id": "intermediateerror19",
+        "name": "Intermediário",
+        "type": "43"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task20",
+        "name": "Tratar situação",
+        "type": "80",
+        "executionAttempts": "0"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "task5"
+      ],
+      [
+        "intermediateerror19",
+        "task20"
+      ],
+      [
+        "servicetask18",
+        "endevent9"
+      ],
+      [
+        "task20",
+        "servicetask18"
+      ],
+      [
+        "task5",
+        "servicetask18"
+      ],
+      [
+        "task5",
+        "endevent13"
+      ],
+      [
+        "task20",
+        "endevent13"
+      ]
+    ],
+    "eventos_anexados": [
+      [
+        "servicetask18",
+        "intermediateerror19"
+      ]
+    ],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://github.com/fluig/Digital-Workplace/tree/47dd1864f3e25953c842bb446c7fcc9d337b5372",
+    "arquivo": "Digital-Workplace-HEAD/DigitalWorkplace.zip!/DigitalWorkplace/workflow/diagrams/Solic_Site.process",
+    "processo": "Solicitacao_Site",
+    "versao": "1",
+    "formulario": "server",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent5",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnGateway",
+        "id": "inclusivegateway6",
+        "name": "Inclusivo",
+        "type": "121"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task8",
+        "name": "ANALISAR MELHORIA",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task10",
+        "name": "IDENTIFICAR OPORTUNIDADE",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task12",
+        "name": "TRATAR RECLAMAÇÃO",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnGateway",
+        "id": "joingateway18",
+        "name": "Join",
+        "type": "127"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent22",
+        "name": "Fim",
+        "type": "60"
+      }
+    ],
+    "transicoes": [
+      [
+        "inclusivegateway6",
+        "task10"
+      ],
+      [
+        "inclusivegateway6",
+        "task12"
+      ],
+      [
+        "inclusivegateway6",
+        "task8"
+      ],
+      [
+        "startevent5",
+        "inclusivegateway6"
+      ],
+      [
+        "task12",
+        "joingateway18"
+      ],
+      [
+        "joingateway18",
+        "endevent22"
+      ],
+      [
+        "task10",
+        "joingateway18"
+      ],
+      [
+        "task8",
+        "joingateway18"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://github.com/sergiomachadosilva/fluig-datasets/tree/e652839a5bc1bc8bf24ca5b01d6cedff4f438b0d",
+    "arquivo": "fluig-datasets-HEAD/dsEnviarEmailComAnexos/processo-exemplo01/workflow/diagrams/enviarEmailComAnexos.process",
+    "processo": "enviarEmailComAnexos",
+    "versao": "16",
+    "formulario": "server",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent1",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task2",
+        "name": "Aprovação",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask4",
+        "name": "Enviar e-mail",
+        "type": "82",
+        "scriptFileName": "enviarEmailComAnexos.servicetask4.js",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endterminate8",
+        "name": "Fim",
+        "type": "68"
+      },
+      {
+        "classe": "BpmnIntermediateEvent",
+        "id": "intermediateerror9",
+        "name": "Intermediário",
+        "type": "43"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task10",
+        "name": "Tratar Erro",
+        "type": "80",
+        "executionAttempts": "0"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent1",
+        "task2"
+      ],
+      [
+        "task2",
+        "servicetask4"
+      ],
+      [
+        "servicetask4",
+        "endterminate8"
+      ],
+      [
+        "intermediateerror9",
+        "task10"
+      ],
+      [
+        "task10",
+        "servicetask4"
+      ]
+    ],
+    "eventos_anexados": [
+      [
+        "servicetask4",
+        "intermediateerror9"
+      ]
+    ],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://github.com/sergiomachadosilva/fluig-datasets/tree/e652839a5bc1bc8bf24ca5b01d6cedff4f438b0d",
+    "arquivo": "fluig-datasets-HEAD/dsEnviarEmailComAnexos/processo-exemplo02/workflow/diagrams/enviarEmailComAnexos.process",
+    "processo": "enviarEmailComAnexos",
+    "versao": "32",
+    "formulario": "server",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent1",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task2",
+        "name": "Aprovação",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask4",
+        "name": "Enviar e-mail",
+        "type": "82",
+        "scriptFileName": "enviarEmailComAnexos.servicetask4.js",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endterminate8",
+        "name": "Fim",
+        "type": "68"
+      },
+      {
+        "classe": "BpmnIntermediateEvent",
+        "id": "intermediateerror9",
+        "name": "Intermediário",
+        "type": "43"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task10",
+        "name": "Tratar Erro",
+        "type": "80",
+        "executionAttempts": "0"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent1",
+        "task2"
+      ],
+      [
+        "task2",
+        "servicetask4"
+      ],
+      [
+        "servicetask4",
+        "endterminate8"
+      ],
+      [
+        "intermediateerror9",
+        "task10"
+      ],
+      [
+        "task10",
+        "servicetask4"
+      ]
+    ],
+    "eventos_anexados": [
+      [
+        "servicetask4",
+        "intermediateerror9"
+      ]
+    ],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://github.com/sergiomachadosilva/fluig-utils/tree/4e4174028f9461e898f1d96e6445c3133d577d37",
+    "arquivo": "fluig-utils-HEAD/projetos/AtualizarDocumento/workflow/diagrams/procAtualizarDocumento.process",
+    "processo": "procAtualizarDocumento",
+    "versao": "17",
+    "formulario": "server",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "servicetask7",
+        "name": "Atualizar Documento",
+        "type": "82",
+        "scriptFileName": "procAtualizarDocumento.servicetask7.js",
+        "executionAttempts": "3",
+        "serviceName": "ECMDocumentService"
+      },
+      {
+        "classe": "BpmnIntermediateEvent",
+        "id": "intermediateerror8",
+        "name": "Intermediário",
+        "type": "43"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task9",
+        "name": "Tratar erro de integração",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endterminate14",
+        "name": "Fim",
+        "type": "68"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "servicetask7"
+      ],
+      [
+        "intermediateerror8",
+        "task9"
+      ],
+      [
+        "task9",
+        "servicetask7"
+      ],
+      [
+        "servicetask7",
+        "endterminate14"
+      ]
+    ],
+    "eventos_anexados": [
+      [
+        "servicetask7",
+        "intermediateerror8"
+      ]
+    ],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://github.com/sergiomachadosilva/fluig-utils/tree/4e4174028f9461e898f1d96e6445c3133d577d37",
+    "arquivo": "fluig-utils-HEAD/projetos/ComponenteAnexos/workflow/diagrams/procAnexos.process",
+    "processo": "procAnexos",
+    "versao": "1",
+    "formulario": "server",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent1",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task2",
+        "name": "Aprovação",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent4",
+        "name": "Fim",
+        "type": "60"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent1",
+        "task2"
+      ],
+      [
+        "task2",
+        "endevent4"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://github.com/fluig/ForcadeVendas/tree/f4ba61582702651b7e7a4ffa3d47f0ffeab2ebbc",
+    "arquivo": "ForcadeVendas-HEAD/workflow/diagrams/ForcaVenda.process",
+    "processo": "ForcaVenda",
+    "versao": "2",
+    "formulario": "server",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent1",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task2",
+        "name": "Atividade",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent4",
+        "name": "Fim",
+        "type": "60"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent1",
+        "task2"
+      ],
+      [
+        "task2",
+        "endevent4"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [],
+    "alertas": []
+  },
+  {
+    "origem": "https://github.com/fluig/HelpDesk/tree/41e16b5a8f2af566d36be883a99b1c876d79c793",
+    "arquivo": "HelpDesk-HEAD/workflow/diagrams/HELP_DESK.process",
+    "processo": "HELP_DESK",
+    "versao": "72",
+    "formulario": "server",
+    "blocos": [
+      {
+        "classe": "BpmnStartEvent",
+        "id": "startevent4",
+        "name": "Início",
+        "type": "10"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task5",
+        "name": "Analisar Ticket",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnTask",
+        "id": "task9",
+        "name": "Validar Solução",
+        "type": "80",
+        "executionAttempts": "0"
+      },
+      {
+        "classe": "BpmnEndEvent",
+        "id": "endevent12",
+        "name": "Fim",
+        "type": "60"
+      }
+    ],
+    "transicoes": [
+      [
+        "startevent4",
+        "task5"
+      ],
+      [
+        "task5",
+        "task9"
+      ],
+      [
+        "task9",
+        "task5"
+      ],
+      [
+        "task9",
+        "endevent12"
+      ]
+    ],
+    "eventos_anexados": [],
+    "anotacoes": [
+      [
+        "annotationtask7",
+        "startevent4"
+      ]
+    ],
+    "alertas": []
+  }
+]

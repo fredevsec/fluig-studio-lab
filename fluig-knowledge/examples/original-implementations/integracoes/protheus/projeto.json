@@ -1,0 +1,40 @@
+{
+  "id": "integracoes/protheus",
+  "nome": "Protheus",
+  "categoria": "Integrações",
+  "problema": "Consultar centro de custo",
+  "campos": [
+    {
+      "nome": "Empresa",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Filial",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Centro de custo",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Integração",
+    "Conferência"
+  ],
+  "saida": "Centro de custo localizado",
+  "fontes": [
+    "R04",
+    "R18"
+  ],
+  "exemplo": {
+    "Empresa": "Empresa DEMO-1",
+    "Filial": "F01",
+    "Centro de custo": "Centro de custo DEMO-3"
+  }
+}

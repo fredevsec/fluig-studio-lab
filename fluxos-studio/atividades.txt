@@ -1,0 +1,39 @@
+contas-a-pagar|Verificar nota fiscal|Validar vencimento|Liberar título
+reembolsos|Aprovar despesa|Conferir comprovante
+prestacao-de-contas|Revisar gastos|Apurar saldo
+solicitacao-de-compras|Aprovar necessidade|Conferir requisição
+cotacao|Coletar ofertas|Comparar preços
+aprovacao-de-compras|Revisar proposta|Autorizar compra|Conferir pedido
+admissao|Confirmar vaga|Validar admissão|Planejar acessos
+demissao|Verificar saída|Revisar acessos|Conferir bens
+ferias|Avaliar cobertura|Validar período
+horas-extras|Autorizar jornada|Conferir horas
+cadastro-de-clientes|Revisar cadastro|Conferir dados fiscais
+pedidos|Validar pedido|Avaliar crédito|Liberar expedição
+crm|Qualificar conta|Revisar oportunidade
+cadastro-de-fornecedores|Conferir empresa|Validar categoria
+homologacao|Verificar validade|Habilitar parceiro
+avaliacao|Conferir entrega|Validar parecer
+nao-conformidades|Tratar desvio|Verificar eficácia
+pops|Revisar procedimento|Autorizar revisão
+auditorias|Examinar evidência|Validar relatório
+estoque|Conferir saldo|Autorizar retirada
+expedicao|Separar volumes|Liberar carga
+transporte|Confirmar coleta|Validar entrega
+gestao-de-contratos|Analisar vigência|Confirmar registro
+aprovacao-de-contratos|Revisar minuta|Autorizar versão
+help-desk|Classificar impacto|Definir atendimento
+gestao-de-chamados|Registrar solução|Aceitar solução
+gestao-documental|Classificar arquivo|Revisar acesso
+aprovacoes-documentais|Conferir revisão|Autorizar publicação
+protheus|Simular consulta|Validar centro de custo
+rm|Simular movimento|Conciliar referência
+datasul|Validar vínculo|Simular avaliação
+winthor|Conferir título|Simular envio
+widgets|Definir componente|Validar público
+dashboards|Conferir indicador|Validar resultado
+intranets|Revisar comunicado|Autorizar publicação
+portal-de-clientes|Verificar conta|Conferir pedido
+portal-de-notas-fiscais|Validar nota|Conferir valor
+garantias|Avaliar ocorrência|Decidir cobertura
+ordens-de-servico|Planejar serviço|Confirmar execução|Aceitar serviço

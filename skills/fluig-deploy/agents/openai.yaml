@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Publicação e reversão"
+  short_description: "Planejar publicação no Studio e retorno de versão"
+  default_prompt: "Use $fluig-deploy para montar uma ordem de publicação e retorno para o pacote do piloto."

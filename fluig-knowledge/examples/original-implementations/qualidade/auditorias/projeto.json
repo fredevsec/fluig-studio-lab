@@ -1,0 +1,46 @@
+{
+  "id": "qualidade/auditorias",
+  "nome": "Auditorias",
+  "categoria": "Qualidade",
+  "problema": "Acompanhar evidências de controle",
+  "campos": [
+    {
+      "nome": "Área",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Controle",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Evidência",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Data",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Auditor",
+    "Gestor"
+  ],
+  "saida": "Relatório concluído",
+  "fontes": [
+    "C09"
+  ],
+  "exemplo": {
+    "Área": "Área DEMO-1",
+    "Controle": "Controle DEMO-2",
+    "Evidência": "Evidência DEMO-3",
+    "Data": "2027-02-04"
+  }
+}

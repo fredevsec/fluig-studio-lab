@@ -1,0 +1,46 @@
+{
+  "id": "comercial/garantias",
+  "nome": "Garantias",
+  "categoria": "Comercial",
+  "problema": "Conferir elegibilidade de peça",
+  "campos": [
+    {
+      "nome": "Peça",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Série",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Ocorrência",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    },
+    {
+      "nome": "Validade",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Técnico",
+    "Comercial"
+  ],
+  "saida": "Garantia aceita",
+  "fontes": [
+    "C06"
+  ],
+  "exemplo": {
+    "Peça": "Peça DEMO-1",
+    "Série": "Série DEMO-2",
+    "Ocorrência": "2027-02-03",
+    "Validade": "2027-12-31"
+  }
+}

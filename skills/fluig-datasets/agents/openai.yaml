@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Datasets e sincronização"
+  short_description: "TOTVS Fluig — Datasets e sincronização"
+  default_prompt: "Use $fluig-datasets para projetar datasets Fluig, DatasetFactory, constraints, cache, sincronização e consulta de dados para formulários."

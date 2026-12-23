@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Desempenho e capacidade"
+  short_description: "Medir latência de formulários, datasets e ERP"
+  default_prompt: "Use $fluig-performance para identificar o custo de abrir um formulário com muitos itens."

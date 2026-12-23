@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Integração Datasul"
+  short_description: "Conciliar pedidos e identificadores no Datasul"
+  default_prompt: "Use $fluig-datasul para diagnosticar a mensagem 132 sem duplicar o pedido do cliente."

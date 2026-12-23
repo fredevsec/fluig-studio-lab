@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · BPM e eventos"
+  short_description: "TOTVS Fluig — BPM e eventos"
+  default_prompt: "Use $fluig-bpm para modelar ou corrigir workflows Fluig, arquivos .process, hAPI, atribuições, alçadas e atividades de serviço."

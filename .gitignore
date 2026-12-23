@@ -1,0 +1,42 @@
+# Contexto de cliente e segredos
+*.local.*
+rag/cliente/
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Fontes de terceiros, sem direito de redistribuição confirmado
+fluig-knowledge/sources/
+rag/fontes/*.pdf
+
+# Eclipse: caches, workspaces e bibliotecas proprietárias do Studio
+eclipse-fluig/**/p2/
+eclipse-fluig/**/teste-config/
+eclipse-fluig/**/teste-luna/
+eclipse-fluig/**/workspace/
+eclipse-fluig/**/workspace-luna/
+eclipse-fluig/**/verificar/build/
+eclipse-fluig/**/artifacts.xml
+*.jar
+*.class
+*.log
+
+# Pacotes gerados que repetem arquivos versionados
+eclipse-fluig/Fluig-Eclipse-39.zip
+eclipse-fluig/piloto/projetos/*.zip
+fluxos-studio/Fluig-39-fluxos.zip
+
+# Python, Node e índice
+__pycache__/
+*.pyc
+*.npz
+.venv/
+node_modules/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+.claude/

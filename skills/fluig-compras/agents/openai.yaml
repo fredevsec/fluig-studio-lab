@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Portal de Compras"
+  short_description: "TOTVS Fluig — Portal de Compras"
+  default_prompt: "Use $fluig-compras para projetar no Fluig solicitações, cotações, mapa comparativo, vencedores por item, alçadas e pedidos de compra no RM."

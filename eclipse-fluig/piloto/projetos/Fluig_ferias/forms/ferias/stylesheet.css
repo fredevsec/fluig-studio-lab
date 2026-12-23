@@ -1,0 +1,15 @@
+#ferias{max-width:920px;margin:20px auto;color:#202a47;font:15px/1.5 system-ui,Arial,sans-serif;padding:0 14px}
+#ferias header{background:linear-gradient(120deg,#344989,#6f48a8);border-radius:15px;padding:26px 30px;color:white}
+#ferias header span{font-weight:700;letter-spacing:2px;font-size:11px;color:#e6e4ff}
+#ferias h1{color:white;font-size:29px;margin:9px 0;line-height:1.2;font-weight:650}
+#ferias p{margin:6px 0}#ferias section{margin:16px 0;padding:22px;border:1px solid #dddfee;border-radius:12px;background:white}
+#ferias h2{font-size:18px;font-weight:650;color:#364580;margin:0 0 18px}
+#ferias .grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}
+#ferias label{display:block;margin:0 0 6px;font-size:14px;font-weight:600}
+#ferias input,#ferias textarea,#ferias select{max-width:100%;width:100%;box-sizing:border-box;padding:10px;border:1px solid #adb5cc;border-radius:7px;background:white;font:inherit;color:inherit}
+#ferias :is(input,textarea,select):is([readonly],[disabled]){background:#f4f6fb;color:#354262;opacity:1}
+#ferias #duracao{color:#206258;background:#edf8f4;margin:18px 0;padding:12px;border-radius:7px}
+#ferias #aviso:not(:empty){padding:15px;margin-top:15px;border-radius:8px;background:#fff3d6;color:#704000}
+#ferias pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#ferias footer{font-size:13px;color:#48536c;padding-bottom:20px}
+@media(max-width:620px){#ferias .grade{grid-template-columns:1fr}#ferias section{padding:15px}#ferias header{padding:19px}}

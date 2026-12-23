@@ -1,0 +1,39 @@
+{
+  "id": "ged/aprovacoes-documentais",
+  "nome": "Aprovações documentais",
+  "categoria": "GED",
+  "problema": "Confirmar revisão para publicação",
+  "campos": [
+    {
+      "nome": "Documento",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Revisão",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Parecer",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Revisor",
+    "Publicador"
+  ],
+  "saida": "Publicação autorizada",
+  "fontes": [
+    "C02"
+  ],
+  "exemplo": {
+    "Documento": "Documento DEMO-1",
+    "Revisão": "4",
+    "Parecer": "Parecer DEMO-3"
+  }
+}

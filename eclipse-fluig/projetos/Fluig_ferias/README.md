@@ -1,0 +1,17 @@
+# Férias • RH
+
+Alvo informado • Voyager 2.0.0. Processo wf_ferias. Formulário local ferias.
+
+## Atribuições para conferir
+
+- wf_ferias • Férias • grp_gestao_rh
+- task7 • Avaliar cobertura • grp_rh_gestor
+- task9 • Validar período • grp_rh_rh
+
+A correção volta ao executor do início. A correção reenviada invalida as decisões anteriores. Confirmar histórico, grupo de gestores e acesso por unidade. Recusa cancela o fluxo.
+
+## Ensaio em homologação
+
+Abra a solicitação, salve rascunho, reabra e envie. Verifique cada etapa na ordem Avaliar cobertura → Validar período. Em cada análise tente devolver sem motivo e confirme o bloqueio. Devolva com motivo e confira o retorno. Teste recusa e aprovação final em solicitações separadas. Confira a persistência e os participantes na Central de Tarefas.
+
+O processo cobre decisões humanas. O objetivo “Período registrado” não implica execução automática em sistemas externos.

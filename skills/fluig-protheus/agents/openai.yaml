@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Integração Protheus"
+  short_description: "Mapear dados e pedidos entre Fluig e Protheus"
+  default_prompt: "Use $fluig-protheus para mapear um pedido de compra com rateio e verificar o retorno do Protheus."

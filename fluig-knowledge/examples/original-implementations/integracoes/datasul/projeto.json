@@ -1,0 +1,39 @@
+{
+  "id": "integracoes/datasul",
+  "nome": "Datasul",
+  "categoria": "Integrações",
+  "problema": "Simular avaliação de experiência",
+  "campos": [
+    {
+      "nome": "Unidade",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Vínculo",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Nota",
+      "tipo": "number",
+      "marca": "%",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "RH",
+    "Integração"
+  ],
+  "saida": "Avaliação conciliada",
+  "fontes": [
+    "C06"
+  ],
+  "exemplo": {
+    "Unidade": "Unidade DEMO-1",
+    "Vínculo": "Vínculo DEMO-2",
+    "Nota": "6"
+  }
+}

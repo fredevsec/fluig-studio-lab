@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Portais e widgets"
+  short_description: "TOTVS Fluig — Portais e widgets"
+  default_prompt: "Use $fluig-wcm para criar páginas WCM, widgets Fluig, portais externos de fornecedores e experiências públicas de cotação."

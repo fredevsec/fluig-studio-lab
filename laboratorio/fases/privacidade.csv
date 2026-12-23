@@ -1,0 +1,40 @@
+﻿Área;Processo;Finalidade proposta;Campos de negócio candidatos além da identidade Fluig;Participantes propostos;Controle sugerido;Controlador e operador;Base legal;Retenção e descarte;Evidência HML
+Financeiro;Contas a pagar;Evitar títulos duplicados;Título, Valor, Vencimento;Fiscal → Financeiro → Tesouraria;Restringir comprovantes e mascarar dados bancários.;Pendente;Pendente;Pendente;Pendente
+Financeiro;Reembolsos;Conferir despesas individuais;Despesa, Valor, Comprovante;Gestor → Financeiro;Restringir comprovantes e mascarar dados bancários.;Pendente;Pendente;Pendente;Pendente
+Financeiro;Prestação de contas;Apurar saldo do adiantamento;Viagem, Adiantamento, Gasto;Gestor → Controladoria;Restringir comprovantes e mascarar dados bancários.;Pendente;Pendente;Pendente;Pendente
+Compras;Solicitação de compras;Justificar necessidade por centro de custo;Produto, Quantidade, Centro de custo, Justificativa;Gestor → Compras;Separar ofertas por fornecedor e rodada.;Pendente;Pendente;Pendente;Pendente
+Compras;Cotação;Comparar ofertas equivalentes por item;Item, Quantidade, Fornecedor A, Unitário A, Fornecedor B, Unitário B;Comprador → Analista;Separar ofertas por fornecedor e rodada.;Pendente;Pendente;Pendente;Pendente
+Compras;Aprovação de compras;Registrar decisão de compra;Requisição, Proposta, Total, ERP;Gestor → Diretoria → Compras;Separar ofertas por fornecedor e rodada.;Pendente;Pendente;Pendente;Pendente
+RH;Admissão;Coordenar integração do colaborador;Candidato fictício, Cargo, Início;Gestor → RH → TI;Restringir ao vínculo e unidade. Separar documentos de saúde.;Pendente;Pendente;Pendente;Pendente
+RH;Demissão;Coordenar baixa de vínculo;Matrícula, Saída, Unidade;RH → TI → Patrimônio;Restringir ao vínculo e unidade. Separar documentos de saúde.;Pendente;Pendente;Pendente;Pendente
+RH;Férias;Planejar ausência;Nome, Chapa, E-mail, Filial, Início, Fim, Substituto;Gestor → RH;Restringir ao vínculo e unidade. Separar documentos de saúde.;Pendente;Pendente;Pendente;Pendente
+RH;Horas extras;Autorizar jornada adicional;Data, Horas, Motivo;Gestor → RH;Restringir ao vínculo e unidade. Separar documentos de saúde.;Pendente;Pendente;Pendente;Pendente
+Comercial;Cadastro de clientes;Evitar cadastros conflitantes;Código, Empresa, Segmento;Comercial → Fiscal;Isolar carteira, cliente e contatos pessoais.;Pendente;Pendente;Pendente;Pendente
+Comercial;Pedidos;Conferir condições de venda;Cliente, Produto, Quantidade, Preço;Comercial → Crédito → Expedição;Isolar carteira, cliente e contatos pessoais.;Pendente;Pendente;Pendente;Pendente
+Comercial;CRM;Acompanhar oportunidades;Oportunidade, Conta, Receita prevista, Próximo contato;Vendedor → Gestor comercial;Isolar carteira, cliente e contatos pessoais.;Pendente;Pendente;Pendente;Pendente
+Fornecedores;Cadastro de fornecedores;Consolidar identificação do parceiro;Código, Empresa, Categoria;Fiscal → Contabilidade;Restringir documentos e dados de representantes.;Pendente;Pendente;Pendente;Pendente
+Fornecedores;Homologação;Verificar documentação vigente;Fornecedor, Documento, Validade, Análise;Qualidade → Compras;Restringir documentos e dados de representantes.;Pendente;Pendente;Pendente;Pendente
+Fornecedores;Avaliação;Registrar desempenho por entrega;Fornecedor, Entrega, Nota, Parecer;Recebimento → Qualidade;Restringir documentos e dados de representantes.;Pendente;Pendente;Pendente;Pendente
+Qualidade;Não conformidades;Tratar desvio e verificar eficácia;Desvio, Causa, Ação corretiva, Prazo;Responsável → Qualidade;Limitar identificação de pessoas nas evidências.;Pendente;Pendente;Pendente;Pendente
+Qualidade;POPs;Controlar revisão de procedimentos;Procedimento, Revisão, Alteração;Revisor → Qualidade;Limitar identificação de pessoas nas evidências.;Pendente;Pendente;Pendente;Pendente
+Qualidade;Auditorias;Acompanhar evidências de controle;Área, Controle, Evidência, Data;Auditor → Gestor;Limitar identificação de pessoas nas evidências.;Pendente;Pendente;Pendente;Pendente
+Logística;Estoque;Controlar saída de material;Item, Armazém, Saldo, Retirada;Almoxarife → Supervisor;Restringir endereços e dados de entrega.;Pendente;Pendente;Pendente;Pendente
+Logística;Expedição;Agendar carregamento;Pedido, Doca, Volumes, Data;Separação → Conferência;Restringir endereços e dados de entrega.;Pendente;Pendente;Pendente;Pendente
+Logística;Transporte;Acompanhar entrega;Carga, Origem, Destino, Previsão;Transportadora → Recebedor;Restringir endereços e dados de entrega.;Pendente;Pendente;Pendente;Pendente
+Jurídico;Gestão de contratos;Controlar vigência;Contrato, Parte, Início, Fim;Jurídico → Gestor;Segregar minutas por parte, revisão e permissão.;Pendente;Pendente;Pendente;Pendente
+Jurídico;Aprovação de contratos;Formalizar aceite de minuta;Contrato, Versão, Objeto, Valor;Jurídico → Diretoria;Segregar minutas por parte, revisão e permissão.;Pendente;Pendente;Pendente;Pendente
+TI;Help Desk;Classificar solicitação de suporte;Serviço, Sintoma, Impacto;Suporte → Especialista;Excluir credenciais de anexos e histórico.;Pendente;Pendente;Pendente;Pendente
+TI;Gestão de chamados;Verificar solução entregue;Chamado, Equipe, Solução;Técnico → Solicitante;Excluir credenciais de anexos e histórico.;Pendente;Pendente;Pendente;Pendente
+GED;Gestão documental;Classificar documento e controlar acesso;Documento, Pasta, Versão, Acesso;Arquivista → Gestor;Revalidar permissão por revisão e download.;Pendente;Pendente;Pendente;Pendente
+GED;Aprovações documentais;Confirmar revisão para publicação;Documento, Revisão, Parecer;Revisor → Publicador;Revalidar permissão por revisão e download.;Pendente;Pendente;Pendente;Pendente
+Integrações;Protheus;Consultar centro de custo;Empresa, Filial, Centro de custo;Integração → Conferência;Limitar payload e conferir empresa no servidor.;Pendente;Pendente;Pendente;Pendente
+Integrações;RM;Conferir movimento de compra;Coligada, Filial, Referência, Total;Integração → Conferência;Limitar payload e conferir empresa no servidor.;Pendente;Pendente;Pendente;Pendente
+Integrações;Datasul;Simular avaliação de experiência;Unidade, Vínculo, Nota;RH → Integração;Limitar payload e conferir empresa no servidor.;Pendente;Pendente;Pendente;Pendente
+Integrações;WinThor;Simular envio de título;Loja, Título, Valor;Financeiro → Integração;Limitar payload e conferir empresa no servidor.;Pendente;Pendente;Pendente;Pendente
+Portais;Widgets;Planejar componente por público;Componente, Público, Fonte;Editor → Administrador;Aplicar escopo antes de exibir ou agregar dados.;Pendente;Pendente;Pendente;Pendente
+Portais;Dashboards;Medir indicadores por período;Indicador, Período, Realizado, Meta;Analista → Gestor;Aplicar escopo antes de exibir ou agregar dados.;Pendente;Pendente;Pendente;Pendente
+Portais;Intranets;Revisar comunicado interno;Título, Público, Texto, Publicação;Comunicação → Editor;Aplicar escopo antes de exibir ou agregar dados.;Pendente;Pendente;Pendente;Pendente
+Portais;Portal de clientes;Acompanhar pedido da conta;Cliente, Pedido, Consulta;Atendimento → Comercial;Aplicar escopo antes de exibir ou agregar dados.;Pendente;Pendente;Pendente;Pendente
+Portais;Portal de notas fiscais;Conferir nota enviada;Fornecedor, Número, Série, Valor;Fiscal → Financeiro;Aplicar escopo antes de exibir ou agregar dados.;Pendente;Pendente;Pendente;Pendente
+Comercial;Garantias;Conferir elegibilidade de peça;Peça, Série, Ocorrência, Validade;Técnico → Comercial;Isolar carteira, cliente e contatos pessoais.;Pendente;Pendente;Pendente;Pendente
+TI;Ordens de serviço;Acompanhar execução técnica;Equipamento, Serviço, Prazo;Planejador → Técnico → Solicitante;Excluir credenciais de anexos e histórico.;Pendente;Pendente;Pendente;Pendente

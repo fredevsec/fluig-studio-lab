@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Privacidade e LGPD"
+  short_description: "Mapear dados pessoais, finalidade e retenção no Fluig"
+  default_prompt: "Use $fluig-lgpd para mapear os dados de um processo de RH e preparar pendências para o controlador."

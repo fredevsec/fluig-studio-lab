@@ -1,0 +1,46 @@
+{
+  "id": "portais/dashboards",
+  "nome": "Dashboards",
+  "categoria": "Portais",
+  "problema": "Medir indicadores por período",
+  "campos": [
+    {
+      "nome": "Indicador",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Período",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Realizado",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    },
+    {
+      "nome": "Meta",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Analista",
+    "Gestor"
+  ],
+  "saida": "Atingimento da meta",
+  "fontes": [
+    "R14"
+  ],
+  "exemplo": {
+    "Indicador": "Indicador DEMO-1",
+    "Período": "Período DEMO-2",
+    "Realizado": "6",
+    "Meta": "200"
+  }
+}

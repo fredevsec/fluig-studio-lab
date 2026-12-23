@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Identity e acessos"
+  short_description: "TOTVS Fluig — Identity e acessos"
+  default_prompt: "Use $fluig-identity para mapear TOTVS Identity, SSO, grupos, papéis, usuários Fluig e vínculos de funcionários do RM."

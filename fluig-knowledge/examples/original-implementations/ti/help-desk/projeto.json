@@ -1,0 +1,43 @@
+{
+  "id": "ti/help-desk",
+  "nome": "Help Desk",
+  "categoria": "TI",
+  "problema": "Classificar solicitação de suporte",
+  "campos": [
+    {
+      "nome": "Serviço",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Sintoma",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Impacto",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ]
+    }
+  ],
+  "papeis": [
+    "Suporte",
+    "Especialista"
+  ],
+  "saida": "Atendimento encaminhado",
+  "fontes": [
+    "R10"
+  ],
+  "exemplo": {
+    "Serviço": "Serviço DEMO-1",
+    "Sintoma": "Sintoma DEMO-2",
+    "Impacto": "Baixo"
+  }
+}

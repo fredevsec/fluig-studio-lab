@@ -1,0 +1,638 @@
+[
+  {
+    "id": "comercial/cadastro-de-clientes",
+    "nome": "Cadastro de clientes",
+    "area": "Comercial",
+    "tasks": [
+      "Revisar cadastro",
+      "Conferir dados fiscais"
+    ],
+    "roles": [
+      "Comercial",
+      "Fiscal"
+    ],
+    "process": "wf_cadastro_de_clientes.process",
+    "form": "cadastro_de_clientes.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "comercial/crm",
+    "nome": "CRM",
+    "area": "Comercial",
+    "tasks": [
+      "Qualificar conta",
+      "Revisar oportunidade"
+    ],
+    "roles": [
+      "Vendedor",
+      "Gestor comercial"
+    ],
+    "process": "wf_crm.process",
+    "form": "crm.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "comercial/garantias",
+    "nome": "Garantias",
+    "area": "Comercial",
+    "tasks": [
+      "Avaliar ocorrência",
+      "Decidir cobertura"
+    ],
+    "roles": [
+      "Técnico",
+      "Comercial"
+    ],
+    "process": "wf_garantias.process",
+    "form": "garantias.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "comercial/pedidos",
+    "nome": "Pedidos",
+    "area": "Comercial",
+    "tasks": [
+      "Validar pedido",
+      "Avaliar crédito",
+      "Liberar expedição"
+    ],
+    "roles": [
+      "Comercial",
+      "Crédito",
+      "Expedição"
+    ],
+    "process": "wf_pedidos.process",
+    "form": "pedidos.zip",
+    "transicoes": 14
+  },
+  {
+    "id": "compras/aprovacao-de-compras",
+    "nome": "Aprovação de compras",
+    "area": "Compras",
+    "tasks": [
+      "Revisar proposta",
+      "Autorizar compra",
+      "Conferir pedido"
+    ],
+    "roles": [
+      "Gestor",
+      "Diretoria",
+      "Compras"
+    ],
+    "process": "wf_aprovacao_de_compras.process",
+    "form": "aprovacao_de_compras.zip",
+    "transicoes": 14
+  },
+  {
+    "id": "compras/cotacao",
+    "nome": "Cotação",
+    "area": "Compras",
+    "tasks": [
+      "Coletar ofertas",
+      "Comparar preços"
+    ],
+    "roles": [
+      "Comprador",
+      "Analista"
+    ],
+    "process": "wf_cotacao.process",
+    "form": "cotacao.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "compras/solicitacao-de-compras",
+    "nome": "Solicitação de compras",
+    "area": "Compras",
+    "tasks": [
+      "Aprovar necessidade",
+      "Conferir requisição"
+    ],
+    "roles": [
+      "Gestor",
+      "Compras"
+    ],
+    "process": "wf_solicitacao_de_compras.process",
+    "form": "solicitacao_de_compras.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "financeiro/contas-a-pagar",
+    "nome": "Contas a pagar",
+    "area": "Financeiro",
+    "tasks": [
+      "Verificar nota fiscal",
+      "Validar vencimento",
+      "Liberar título"
+    ],
+    "roles": [
+      "Fiscal",
+      "Financeiro",
+      "Tesouraria"
+    ],
+    "process": "wf_contas_a_pagar.process",
+    "form": "contas_a_pagar.zip",
+    "transicoes": 14
+  },
+  {
+    "id": "financeiro/prestacao-de-contas",
+    "nome": "Prestação de contas",
+    "area": "Financeiro",
+    "tasks": [
+      "Revisar gastos",
+      "Apurar saldo"
+    ],
+    "roles": [
+      "Gestor",
+      "Controladoria"
+    ],
+    "process": "wf_prestacao_de_contas.process",
+    "form": "prestacao_de_contas.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "financeiro/reembolsos",
+    "nome": "Reembolsos",
+    "area": "Financeiro",
+    "tasks": [
+      "Aprovar despesa",
+      "Conferir comprovante"
+    ],
+    "roles": [
+      "Gestor",
+      "Financeiro"
+    ],
+    "process": "wf_reembolsos.process",
+    "form": "reembolsos.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "fornecedores/avaliacao",
+    "nome": "Avaliação",
+    "area": "Fornecedores",
+    "tasks": [
+      "Conferir entrega",
+      "Validar parecer"
+    ],
+    "roles": [
+      "Recebimento",
+      "Qualidade"
+    ],
+    "process": "wf_avaliacao.process",
+    "form": "avaliacao.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "fornecedores/cadastro-de-fornecedores",
+    "nome": "Cadastro de fornecedores",
+    "area": "Fornecedores",
+    "tasks": [
+      "Conferir empresa",
+      "Validar categoria"
+    ],
+    "roles": [
+      "Fiscal",
+      "Contabilidade"
+    ],
+    "process": "wf_cadastro_de_fornecedores.process",
+    "form": "cadastro_de_fornecedores.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "fornecedores/homologacao",
+    "nome": "Homologação",
+    "area": "Fornecedores",
+    "tasks": [
+      "Verificar validade",
+      "Habilitar parceiro"
+    ],
+    "roles": [
+      "Qualidade",
+      "Compras"
+    ],
+    "process": "wf_homologacao.process",
+    "form": "homologacao.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "ged/aprovacoes-documentais",
+    "nome": "Aprovações documentais",
+    "area": "GED",
+    "tasks": [
+      "Conferir revisão",
+      "Autorizar publicação"
+    ],
+    "roles": [
+      "Revisor",
+      "Publicador"
+    ],
+    "process": "wf_aprovacoes_documentais.process",
+    "form": "aprovacoes_documentais.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "ged/gestao-documental",
+    "nome": "Gestão documental",
+    "area": "GED",
+    "tasks": [
+      "Classificar arquivo",
+      "Revisar acesso"
+    ],
+    "roles": [
+      "Arquivista",
+      "Gestor"
+    ],
+    "process": "wf_gestao_documental.process",
+    "form": "gestao_documental.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "integracoes/datasul",
+    "nome": "Datasul",
+    "area": "Integrações",
+    "tasks": [
+      "Validar vínculo",
+      "Simular avaliação"
+    ],
+    "roles": [
+      "RH",
+      "Integração"
+    ],
+    "process": "wf_datasul.process",
+    "form": "datasul.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "integracoes/protheus",
+    "nome": "Protheus",
+    "area": "Integrações",
+    "tasks": [
+      "Simular consulta",
+      "Validar centro de custo"
+    ],
+    "roles": [
+      "Integração",
+      "Conferência"
+    ],
+    "process": "wf_protheus.process",
+    "form": "protheus.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "integracoes/rm",
+    "nome": "RM",
+    "area": "Integrações",
+    "tasks": [
+      "Simular movimento",
+      "Conciliar referência"
+    ],
+    "roles": [
+      "Integração",
+      "Conferência"
+    ],
+    "process": "wf_rm.process",
+    "form": "rm.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "integracoes/winthor",
+    "nome": "WinThor",
+    "area": "Integrações",
+    "tasks": [
+      "Conferir título",
+      "Simular envio"
+    ],
+    "roles": [
+      "Financeiro",
+      "Integração"
+    ],
+    "process": "wf_winthor.process",
+    "form": "winthor.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "juridico/aprovacao-de-contratos",
+    "nome": "Aprovação de contratos",
+    "area": "Jurídico",
+    "tasks": [
+      "Revisar minuta",
+      "Autorizar versão"
+    ],
+    "roles": [
+      "Jurídico",
+      "Diretoria"
+    ],
+    "process": "wf_aprovacao_de_contratos.process",
+    "form": "aprovacao_de_contratos.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "juridico/gestao-de-contratos",
+    "nome": "Gestão de contratos",
+    "area": "Jurídico",
+    "tasks": [
+      "Analisar vigência",
+      "Confirmar registro"
+    ],
+    "roles": [
+      "Jurídico",
+      "Gestor"
+    ],
+    "process": "wf_gestao_de_contratos.process",
+    "form": "gestao_de_contratos.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "logistica/estoque",
+    "nome": "Estoque",
+    "area": "Logística",
+    "tasks": [
+      "Conferir saldo",
+      "Autorizar retirada"
+    ],
+    "roles": [
+      "Almoxarife",
+      "Supervisor"
+    ],
+    "process": "wf_estoque.process",
+    "form": "estoque.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "logistica/expedicao",
+    "nome": "Expedição",
+    "area": "Logística",
+    "tasks": [
+      "Separar volumes",
+      "Liberar carga"
+    ],
+    "roles": [
+      "Separação",
+      "Conferência"
+    ],
+    "process": "wf_expedicao.process",
+    "form": "expedicao.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "logistica/transporte",
+    "nome": "Transporte",
+    "area": "Logística",
+    "tasks": [
+      "Confirmar coleta",
+      "Validar entrega"
+    ],
+    "roles": [
+      "Transportadora",
+      "Recebedor"
+    ],
+    "process": "wf_transporte.process",
+    "form": "transporte.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "portais/dashboards",
+    "nome": "Dashboards",
+    "area": "Portais",
+    "tasks": [
+      "Conferir indicador",
+      "Validar resultado"
+    ],
+    "roles": [
+      "Analista",
+      "Gestor"
+    ],
+    "process": "wf_dashboards.process",
+    "form": "dashboards.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "portais/intranets",
+    "nome": "Intranets",
+    "area": "Portais",
+    "tasks": [
+      "Revisar comunicado",
+      "Autorizar publicação"
+    ],
+    "roles": [
+      "Comunicação",
+      "Editor"
+    ],
+    "process": "wf_intranets.process",
+    "form": "intranets.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "portais/portal-de-clientes",
+    "nome": "Portal de clientes",
+    "area": "Portais",
+    "tasks": [
+      "Verificar conta",
+      "Conferir pedido"
+    ],
+    "roles": [
+      "Atendimento",
+      "Comercial"
+    ],
+    "process": "wf_portal_de_clientes.process",
+    "form": "portal_de_clientes.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "portais/portal-de-notas-fiscais",
+    "nome": "Portal de notas fiscais",
+    "area": "Portais",
+    "tasks": [
+      "Validar nota",
+      "Conferir valor"
+    ],
+    "roles": [
+      "Fiscal",
+      "Financeiro"
+    ],
+    "process": "wf_portal_de_notas_fiscais.process",
+    "form": "portal_de_notas_fiscais.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "portais/widgets",
+    "nome": "Widgets",
+    "area": "Portais",
+    "tasks": [
+      "Definir componente",
+      "Validar público"
+    ],
+    "roles": [
+      "Editor",
+      "Administrador"
+    ],
+    "process": "wf_widgets.process",
+    "form": "widgets.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "qualidade/auditorias",
+    "nome": "Auditorias",
+    "area": "Qualidade",
+    "tasks": [
+      "Examinar evidência",
+      "Validar relatório"
+    ],
+    "roles": [
+      "Auditor",
+      "Gestor"
+    ],
+    "process": "wf_auditorias.process",
+    "form": "auditorias.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "qualidade/nao-conformidades",
+    "nome": "Não conformidades",
+    "area": "Qualidade",
+    "tasks": [
+      "Tratar desvio",
+      "Verificar eficácia"
+    ],
+    "roles": [
+      "Responsável",
+      "Qualidade"
+    ],
+    "process": "wf_nao_conformidades.process",
+    "form": "nao_conformidades.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "qualidade/pops",
+    "nome": "POPs",
+    "area": "Qualidade",
+    "tasks": [
+      "Revisar procedimento",
+      "Autorizar revisão"
+    ],
+    "roles": [
+      "Revisor",
+      "Qualidade"
+    ],
+    "process": "wf_pops.process",
+    "form": "pops.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "rh/admissao",
+    "nome": "Admissão",
+    "area": "RH",
+    "tasks": [
+      "Confirmar vaga",
+      "Validar admissão",
+      "Planejar acessos"
+    ],
+    "roles": [
+      "Gestor",
+      "RH",
+      "TI"
+    ],
+    "process": "wf_admissao.process",
+    "form": "admissao.zip",
+    "transicoes": 14
+  },
+  {
+    "id": "rh/demissao",
+    "nome": "Demissão",
+    "area": "RH",
+    "tasks": [
+      "Verificar saída",
+      "Revisar acessos",
+      "Conferir bens"
+    ],
+    "roles": [
+      "RH",
+      "TI",
+      "Patrimônio"
+    ],
+    "process": "wf_demissao.process",
+    "form": "demissao.zip",
+    "transicoes": 14
+  },
+  {
+    "id": "rh/ferias",
+    "nome": "Férias",
+    "area": "RH",
+    "tasks": [
+      "Avaliar cobertura",
+      "Validar período"
+    ],
+    "roles": [
+      "Gestor",
+      "RH"
+    ],
+    "process": "wf_ferias.process",
+    "form": "ferias.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "rh/horas-extras",
+    "nome": "Horas extras",
+    "area": "RH",
+    "tasks": [
+      "Autorizar jornada",
+      "Conferir horas"
+    ],
+    "roles": [
+      "Gestor",
+      "RH"
+    ],
+    "process": "wf_horas_extras.process",
+    "form": "horas_extras.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "ti/gestao-de-chamados",
+    "nome": "Gestão de chamados",
+    "area": "TI",
+    "tasks": [
+      "Registrar solução",
+      "Aceitar solução"
+    ],
+    "roles": [
+      "Técnico",
+      "Solicitante"
+    ],
+    "process": "wf_gestao_de_chamados.process",
+    "form": "gestao_de_chamados.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "ti/help-desk",
+    "nome": "Help Desk",
+    "area": "TI",
+    "tasks": [
+      "Classificar impacto",
+      "Definir atendimento"
+    ],
+    "roles": [
+      "Suporte",
+      "Especialista"
+    ],
+    "process": "wf_help_desk.process",
+    "form": "help_desk.zip",
+    "transicoes": 10
+  },
+  {
+    "id": "ti/ordens-de-servico",
+    "nome": "Ordens de serviço",
+    "area": "TI",
+    "tasks": [
+      "Planejar serviço",
+      "Confirmar execução",
+      "Aceitar serviço"
+    ],
+    "roles": [
+      "Planejador",
+      "Técnico",
+      "Solicitante"
+    ],
+    "process": "wf_ordens_de_servico.process",
+    "form": "ordens_de_servico.zip",
+    "transicoes": 14
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "comercial/crm",
+  "nome": "CRM",
+  "categoria": "Comercial",
+  "problema": "Acompanhar oportunidades",
+  "campos": [
+    {
+      "nome": "Oportunidade",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Conta",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Receita prevista",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    },
+    {
+      "nome": "Próximo contato",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Vendedor",
+    "Gestor comercial"
+  ],
+  "saida": "Oportunidade qualificada",
+  "fontes": [
+    "C14",
+    "C19"
+  ],
+  "exemplo": {
+    "Oportunidade": "Oportunidade DEMO-1",
+    "Conta": "Conta DEMO-2",
+    "Receita prevista": "6",
+    "Próximo contato": "2027-02-04"
+  }
+}

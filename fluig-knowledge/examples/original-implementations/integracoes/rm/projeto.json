@@ -1,0 +1,47 @@
+{
+  "id": "integracoes/rm",
+  "nome": "RM",
+  "categoria": "Integrações",
+  "problema": "Conferir movimento de compra",
+  "campos": [
+    {
+      "nome": "Coligada",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Filial",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Referência",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Total",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Integração",
+    "Conferência"
+  ],
+  "saida": "Movimento conciliado",
+  "fontes": [
+    "R15",
+    "R16"
+  ],
+  "exemplo": {
+    "Coligada": "Coligada DEMO-1",
+    "Filial": "F01",
+    "Referência": "Referência DEMO-3",
+    "Total": "8"
+  }
+}

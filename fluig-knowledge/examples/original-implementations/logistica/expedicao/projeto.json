@@ -1,0 +1,47 @@
+{
+  "id": "logistica/expedicao",
+  "nome": "Expedição",
+  "categoria": "Logística",
+  "problema": "Agendar carregamento",
+  "campos": [
+    {
+      "nome": "Pedido",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Doca",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Volumes",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Data",
+      "tipo": "date",
+      "marca": "@",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Separação",
+    "Conferência"
+  ],
+  "saida": "Carga liberada",
+  "fontes": [
+    "C10",
+    "C03"
+  ],
+  "exemplo": {
+    "Pedido": "Pedido DEMO-1",
+    "Doca": "Doca DEMO-2",
+    "Volumes": "6",
+    "Data": "2027-02-04"
+  }
+}

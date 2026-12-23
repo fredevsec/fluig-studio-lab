@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Testes automatizados"
+  short_description: "Testar eventos, formulários e contratos de datasets"
+  default_prompt: "Use $fluig-testes para criar regressões para índices pai-filho esparsos e respostas fora de ordem."

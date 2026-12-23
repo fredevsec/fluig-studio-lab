@@ -1,0 +1,40 @@
+{
+  "id": "comercial/cadastro-de-clientes",
+  "nome": "Cadastro de clientes",
+  "categoria": "Comercial",
+  "problema": "Evitar cadastros conflitantes",
+  "campos": [
+    {
+      "nome": "Código",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Empresa",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Segmento",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Comercial",
+    "Fiscal"
+  ],
+  "saida": "Cliente validado",
+  "fontes": [
+    "R06",
+    "C01"
+  ],
+  "exemplo": {
+    "Código": "Código DEMO-1",
+    "Empresa": "Empresa DEMO-2",
+    "Segmento": "Segmento DEMO-3"
+  }
+}

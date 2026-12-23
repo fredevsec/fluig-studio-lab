@@ -1,0 +1,47 @@
+{
+  "id": "logistica/estoque",
+  "nome": "Estoque",
+  "categoria": "Logística",
+  "problema": "Controlar saída de material",
+  "campos": [
+    {
+      "nome": "Item",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Armazém",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Saldo",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Retirada",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Almoxarife",
+    "Supervisor"
+  ],
+  "saida": "Novo saldo",
+  "fontes": [
+    "R04",
+    "C20"
+  ],
+  "exemplo": {
+    "Item": "Item DEMO-1",
+    "Armazém": "Armazém DEMO-2",
+    "Saldo": "30",
+    "Retirada": "8"
+  }
+}

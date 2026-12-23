@@ -1,0 +1,60 @@
+{
+  "id": "compras/cotacao",
+  "nome": "Cotação",
+  "categoria": "Compras",
+  "problema": "Comparar ofertas equivalentes por item",
+  "campos": [
+    {
+      "nome": "Item",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Quantidade",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Fornecedor A",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Unitário A",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    },
+    {
+      "nome": "Fornecedor B",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Unitário B",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Comprador",
+    "Analista"
+  ],
+  "saida": "Menor total por item",
+  "fontes": [
+    "R03"
+  ],
+  "exemplo": {
+    "Item": "Item DEMO-1",
+    "Quantidade": "4",
+    "Fornecedor A": "Fornecedor A DEMO-3",
+    "Unitário A": "8",
+    "Fornecedor B": "Fornecedor B DEMO-5",
+    "Unitário B": "12"
+  }
+}

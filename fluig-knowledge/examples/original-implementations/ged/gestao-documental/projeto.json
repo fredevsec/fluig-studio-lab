@@ -1,0 +1,50 @@
+{
+  "id": "ged/gestao-documental",
+  "nome": "Gestão documental",
+  "categoria": "GED",
+  "problema": "Classificar documento e controlar acesso",
+  "campos": [
+    {
+      "nome": "Documento",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Pasta",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Versão",
+      "tipo": "number",
+      "marca": "#",
+      "opcoes": null
+    },
+    {
+      "nome": "Acesso",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": [
+        "Equipe",
+        "Restrito"
+      ]
+    }
+  ],
+  "papeis": [
+    "Arquivista",
+    "Gestor"
+  ],
+  "saida": "Documento classificado",
+  "fontes": [
+    "C12",
+    "C15"
+  ],
+  "exemplo": {
+    "Documento": "Documento DEMO-1",
+    "Pasta": "Pasta DEMO-2",
+    "Versão": "6",
+    "Acesso": "Equipe"
+  }
+}

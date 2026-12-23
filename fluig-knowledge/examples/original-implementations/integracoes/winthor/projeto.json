@@ -1,0 +1,39 @@
+{
+  "id": "integracoes/winthor",
+  "nome": "WinThor",
+  "categoria": "Integrações",
+  "problema": "Simular envio de título",
+  "campos": [
+    {
+      "nome": "Loja",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Título",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Valor",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Financeiro",
+    "Integração"
+  ],
+  "saida": "Título conciliado",
+  "fontes": [
+    "C07"
+  ],
+  "exemplo": {
+    "Loja": "Loja DEMO-1",
+    "Título": "Título DEMO-2",
+    "Valor": "6"
+  }
+}

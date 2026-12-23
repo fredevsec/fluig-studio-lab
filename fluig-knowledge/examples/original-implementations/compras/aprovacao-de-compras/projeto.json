@@ -1,0 +1,52 @@
+{
+  "id": "compras/aprovacao-de-compras",
+  "nome": "Aprovação de compras",
+  "categoria": "Compras",
+  "problema": "Registrar decisão de compra",
+  "campos": [
+    {
+      "nome": "Requisição",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Proposta",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Total",
+      "tipo": "number",
+      "marca": "$",
+      "opcoes": null
+    },
+    {
+      "nome": "ERP",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": [
+        "RM",
+        "Protheus"
+      ]
+    }
+  ],
+  "papeis": [
+    "Gestor",
+    "Diretoria",
+    "Compras"
+  ],
+  "saida": "Pedido simulado",
+  "fontes": [
+    "R15",
+    "R16",
+    "R18"
+  ],
+  "exemplo": {
+    "Requisição": "Requisição DEMO-1",
+    "Proposta": "Proposta DEMO-2",
+    "Total": "6",
+    "ERP": "RM"
+  }
+}

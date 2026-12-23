@@ -1,0 +1,17 @@
+#pedido{max-width:920px;margin:20px auto;color:#202a47;font:15px/1.5 system-ui,Arial,sans-serif;padding:0 14px}
+#pedido header{background:linear-gradient(120deg,#344989,#6f48a8);border-radius:15px;padding:26px 30px;color:white}
+#pedido header span{font-weight:700;letter-spacing:2px;font-size:11px;color:#e6e4ff}
+#pedido h1{color:white;font-size:29px;margin:9px 0;line-height:1.2;font-weight:650}
+#pedido p{margin:6px 0}#pedido section{margin:16px 0;padding:22px;border:1px solid #dddfee;border-radius:12px;background:white}
+#pedido h2{font-size:18px;font-weight:650;color:#364580;margin:0 0 18px}
+#pedido .grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}
+#pedido label{display:block;margin:0 0 6px;font-size:14px;font-weight:600}
+#pedido input,#pedido textarea,#pedido select{max-width:100%;width:100%;box-sizing:border-box;padding:10px;border:1px solid #adb5cc;border-radius:7px;background:white;font:inherit;color:inherit}
+#pedido :is(input,textarea,select):is([readonly],[disabled]){background:#f4f6fb;color:#354262;opacity:1}
+#pedido #duracao{color:#206258;background:#edf8f4;margin:18px 0;padding:12px;border-radius:7px}
+#pedido #aviso:not(:empty){padding:15px;margin-top:15px;border-radius:8px;background:#fff3d6;color:#704000}
+#pedido pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#pedido footer{font-size:13px;color:#48536c;padding-bottom:20px}
+@media(max-width:620px){#pedido .grade{grid-template-columns:1fr}#pedido section{padding:15px}#pedido header{padding:19px}}
+
+#pedido [hidden]{display:none!important} #pedido #resumo:not(:empty){display:block;background:#edf8f4;color:#175348;padding:12px;margin-top:12px} #pedido .grade>div{min-width:0} #pedido .grade:before,#pedido .grade:after{display:none}

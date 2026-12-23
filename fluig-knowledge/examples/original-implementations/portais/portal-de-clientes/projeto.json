@@ -1,0 +1,40 @@
+{
+  "id": "portais/portal-de-clientes",
+  "nome": "Portal de clientes",
+  "categoria": "Portais",
+  "problema": "Acompanhar pedido da conta",
+  "campos": [
+    {
+      "nome": "Cliente",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Pedido",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    },
+    {
+      "nome": "Consulta",
+      "tipo": "text",
+      "marca": "",
+      "opcoes": null
+    }
+  ],
+  "papeis": [
+    "Atendimento",
+    "Comercial"
+  ],
+  "saida": "Posição do pedido",
+  "fontes": [
+    "C01",
+    "R07"
+  ],
+  "exemplo": {
+    "Cliente": "Cliente DEMO-1",
+    "Pedido": "Pedido DEMO-2",
+    "Consulta": "Consulta DEMO-3"
+  }
+}

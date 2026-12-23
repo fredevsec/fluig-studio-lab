@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · Infraestrutura Fluig"
+  short_description: "Revisar topologia, dependências e restauração"
+  default_prompt: "Use $fluig-infraestrutura para preparar um roteiro de restauração isolada com verificação do GED."

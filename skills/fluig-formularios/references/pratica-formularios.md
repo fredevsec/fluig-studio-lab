@@ -1,0 +1,9 @@
+## Inicialização, rascunho e movimentação em bloco
+
+No [formulário da TOTVS](https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/solicitacao-compra-rm/forms/solicitacao_compra/events), displayFields preenche dados de quem solicita e de quem aprova em etapas distintas. enableFields aplica edição por atividade. validateForm considera WKCompletTask, WKNumState e WKNextState. A amostra ignora salvamento e destino igual à origem. Decida se o autoencaminhamento do seu fluxo exige validação. afterProcessCreate grava codigoSolicitacao via hAPI após a criação. Não sobrescreva o solicitante com o aprovador.
+
+Na [movimentação em bloco](https://centraldeatendimento.totvs.com/hc/pt-br/articles/27663240804887-Fluig-Plataforma-BPM-Comportamento-dos-eventos-validateForm-e-displayFields-em-movimenta%C3%A7%C3%A3o-em-bloco) validateForm é chamado e displayFields não. Teste movimentar sem abrir a tela. A validação precisa obter valores obrigatórios de fontes persistidas ou conferidas no servidor. Não use apenas campos visuais como prova da decisão.
+
+## Modal, datatable e pai-filho
+
+No [exemplo de solicitação de compra](https://git.fluig.com/projects/SAMPLES/repos/exemplos-avancados-de-processos/browse/solicitacao-compra-rm/forms/solicitacao_compra), custom.js coordena campos, datatable.js apresenta os itens, modal.js trata edição. O contrato persistido é tabela_itens. Valide a tabela com form.getChildrenIndexes e leia cada campo pelo sufixo ___índice. Em workflow a amostra usa hAPI.getChildrenIndexes. A posição do item na tabela filtrada pode mudar. Teste incluir três linhas, excluir a segunda, ordenar, editar a terceira e reabrir. Exija que produto, unidade e quantidade continuem na mesma linha. Consulte a [documentação do exemplo](https://centraldeatendimento.totvs.com/hc/pt-br/articles/56890530915603-Fluig-Plataforma-BPM-Exemplo-de-processo-de-cria%C3%A7%C3%A3o-de-solicita%C3%A7%C3%A3o-de-compra-no-RM).

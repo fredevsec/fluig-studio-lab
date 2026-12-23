@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluig · APIs e integrações"
+  short_description: "TOTVS Fluig — APIs e integrações"
+  default_prompt: "Use $fluig-apis para integrar Fluig por REST ou SOAP com sistemas externos, movimentar tarefas pela API e definir contratos com Protheus, Datasul ou middleware."
