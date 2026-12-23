@@ -27,7 +27,7 @@ function conferir(s,ler){
   return "";
  }
  for(var i=0;i<etapas.length;i++)if(etapas[i]===s){
-  var d=v("decisao_"+s);
+  var d=String(ler("decisao_"+s)||"");
   if(!/^(aprovar|devolver|recusar)$/.test(d))return "Selecione a decisão desta etapa.";
   if(d!=="aprovar"&&!v("motivo_"+s))return "Justifique a devolução ou recusa.";
   if(d==="aprovar"&&campos.unitario_a&&num("unitario_a")===num("unitario_b"))return "Ofertas empatadas. Devolva para revisar a cotação.";

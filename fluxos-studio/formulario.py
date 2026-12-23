@@ -1,4 +1,5 @@
 import json,re,struct
+from pathlib import Path
 from html import escape
 from diagrama import chave
 ESTILO = """/* Estilo dos fluxos do fluig-studio-lab */
@@ -63,13 +64,20 @@ function displayFields(form, customHTML) {
 }
 """
     enable=config+r"""
+function liberar(form,k,on){
+ // O terceiro parâmetro protege no servidor o valor do campo bloqueado.
+ if(on)form.setEnabled(k,true);else form.setEnabled(k,false,true);
+}
 function enableFields(form) {
  var s=Number(getValue("WKNumState")),edit=form.getFormMode()!="VIEW";
- for(var k in campos) form.setEnabled(k,edit && (s===0||s===5||s===6));
+ form.setEnhancedSecurityHiddenInputs(true);
+ var fixos=["nomeSolicitante","emailSolicitante","matSolicitante","idProcesso"];
+ for(var j=0;j<fixos.length;j++)liberar(form,fixos[j],false);
+ for(var k in campos) liberar(form,k,edit && (s===0||s===5||s===6));
  for(var i=0;i<etapas.length;i++){
   var a=etapas[i];
-  form.setEnabled("decisao_"+a,edit && s===a);
-  form.setEnabled("motivo_"+a,edit && s===a);
+  liberar(form,"decisao_"+a,edit && s===a);
+  liberar(form,"motivo_"+a,edit && s===a);
  }
 }
 """
@@ -101,7 +109,7 @@ function conferir(s,ler){
   return "";
  }
  for(var i=0;i<etapas.length;i++)if(etapas[i]===s){
-  var d=v("decisao_"+s);
+  var d=String(ler("decisao_"+s)||"");
   if(!/^(aprovar|devolver|recusar)$/.test(d))return "Selecione a decisão desta etapa.";
   if(d!=="aprovar"&&!v("motivo_"+s))return "Justifique a devolução ou recusa.";
   if(d==="aprovar"&&campos.unitario_a&&num("unitario_a")===num("unitario_b"))return "Ofertas empatadas. Devolva para revisar a cotação.";
@@ -110,12 +118,15 @@ function conferir(s,ler){
  return "Atividade sem regra. Confira o vínculo do formulário.";
 }
 """
-    validate=rules+r"""
+    aceite=[s for s,r in zip(stages,p['papeis']) if r=='Solicitante']
+    segregacao='var doSolicitante='+json.dumps(aceite)+';\n'+(Path(__file__).resolve().parent/'segregacao.js').read_text(encoding='utf8')
+    validate=rules+segregacao+r"""
 function validateForm(form) {
  if(String(getValue("WKCompletTask"))!=="true")return;
  var s=Number(getValue("WKNumState"));
  var msg=conferir(s,function(k){return form.getValue(k);});
  if(msg)throw msg;
+ if(s!==0&&s!==5&&s!==6)impedirAutoaprovacao(form,s);
  if(s===6||s===5||s===0){
   for(var i=0;i<etapas.length;i++){
    form.setValue("decisao_"+etapas[i],"");

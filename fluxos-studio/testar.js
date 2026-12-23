@@ -2,9 +2,10 @@ const vm=require('node:vm'),assert=require('node:assert/strict')
 const tests=JSON.parse(require('fs').readFileSync(0,'utf8'))
 for(const t of tests){
  let state=0,complete=true,values={...t.exemplo},enabled={}
- const form={getFormMode:()=>'MOD',getValue:k=>values[k]||'',setValue:(k,v)=>values[k]=v,setEnabled:(k,b)=>enabled[k]=b}
- const ctx={getValue:k=>({WKNumState:state,WKUser:'teste',WKCompletTask:complete,WKNumProces:1})[k],
+ const form={getFormMode:()=>'MOD',getValue:k=>values[k]||'',setValue:(k,v)=>values[k]=v,setEnabled:(k,b)=>enabled[k]=b,setEnhancedSecurityHiddenInputs:()=>{}}
+ const ctx={getValue:k=>({WKNumState:state,WKUser:state>6?'aprovador':'teste',WKCompletTask:complete,WKNumProces:1})[k],
  fluigAPI:{getUserService:()=>({getCurrent:()=>({getFullName:()=>'Teste',getEmail:()=>'teste@example.invalid'})})},
+ DatasetFactory:{createConstraint:(...a)=>a,getDataset:(n,f,c)=>({rowsCount:1,getValue:(i,k)=>k==='requesterId'?'teste':c[0][1]})},ConstraintType:{MUST:1},
  document:{getElementById:k=>({value:form.getValue(k)})},window:{}}
  vm.createContext(ctx)
  for(const [file,script] of Object.entries(t.scripts)){

@@ -67,9 +67,8 @@ for p in json.loads((root/'fluxos-studio/entrega/manifesto.json').read_text(enco
     html=html.split('<form ')[0]+body
     put(code+'.html',html);put('stylesheet.css',css)
     config='var tecnicos='+json.dumps(assigned)+', titulos='+json.dumps(titles,ensure_ascii=False)+';\n'
-    enable=config+get('events/enableFields.js').replace('edit && (s===0||s===5||s===6)','edit && (tecnicos.indexOf(k)>=0?s===7:(s===0||s===5||s===6))').replace(' for(var k in campos)', ''' var fixos=["nomeSolicitante","emailSolicitante","matSolicitante","idProcesso","historicoCorrecoes"];
- for(var j=0;j<fixos.length;j++)form.setEnabled(fixos[j],false);
- for(var k in campos)''')
+    enable=config+get('events/enableFields.js').replace('edit && (s===0||s===5||s===6)','edit && (tecnicos.indexOf(k)>=0?s===7:(s===0||s===5||s===6))').replace('"idProcesso"]','"idProcesso","historicoCorrecoes"]')
+    assert enable.count('historicoCorrecoes')==1 and 'tecnicos.indexOf(k)>=0?s===7' in enable
     put('events/enableFields.js',enable)
     common=config+get('beforeSendValidate.js').split('var beforeSendValidate')[0]
     common=common.replace('function conferir(s,ler)','function conferir(s,ler,todos)').replace('var f=campos[k]', 'if(!todos&&tecnicos.indexOf(k)>=0)continue;\n   var f=campos[k]').replace('if(campos.fornecedor_a','if(todos&&campos.fornecedor_a').replace('campos.validade &&','campos.validade && (todos||!campos.analise) &&')
@@ -87,7 +86,9 @@ for p in json.loads((root/'fluxos-studio/entrega/manifesto.json').read_text(enco
  if(msg)throw msg;
  return true;
 };''')
-    put('events/validateForm.js',common+r'''
+    aceite=[n for n,role in zip(stages,p['roles']) if role=='Solicitante']
+    segregacao='var doSolicitante='+json.dumps(aceite)+';\n'+(root/'fluxos-studio/segregacao.js').read_text(encoding='utf8')
+    put('events/validateForm.js',common+segregacao+r'''
 function validateForm(form){
  if(String(getValue("WKCompletTask"))!=="true")return;
  var s=Number(getValue("WKNumState")),i,a;
@@ -118,6 +119,7 @@ function validateForm(form){
   for(i=0;i<etapas.length&&etapas[i]!==s;i++){
    if(v("decisao_"+etapas[i])!=="aprovar")throw "Aprovação anterior pendente.";
   }
+  impedirAutoaprovacao(form,s);
  }
 }''')
     custom=get('customizado.js').split(' if(window.etapaAtual===6)')[0].replace('document.addEventListener("DOMContentLoaded",function(){',';(function(){\n function atualizar(){')

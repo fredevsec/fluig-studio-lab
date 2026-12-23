@@ -29,7 +29,7 @@ function conferir(s,ler,todos){
   return "";
  }
  for(var i=0;i<etapas.length;i++)if(etapas[i]===s){
-  var d=v("decisao_"+s);
+  var d=String(ler("decisao_"+s)||"");
   if(!/^(aprovar|devolver|recusar)$/.test(d))return "Selecione a decisão desta etapa.";
   if(d!=="aprovar"&&!v("motivo_"+s))return "Justifique a devolução ou recusa.";
   if(v("motivo_"+s).length>1000)return "Justificativa muito longa.";
@@ -43,6 +43,25 @@ function conferir(s,ler,todos){
  return "Atividade sem regra. Confira o vínculo do formulário.";
 }
 
+var doSolicitante=[9];
+// Quem solicitou não aprova o próprio pedido. O solicitante vem do registro do processo no servidor.
+// Sem confirmação do registro, a aprovação é bloqueada.
+function identidade(x){return String(x==null?"":x).replace(/^\s+|\s+$/g,"").toLowerCase();}
+function solicitanteRegistrado(){
+ var id=String(getValue("WKNumProces")||""),chave="workflowProcessPK.processInstanceId";
+ if(!/^[1-9]\d*$/.test(id))return "";
+ var ds=DatasetFactory.getDataset("workflowProcess",null,[DatasetFactory.createConstraint(chave,id,id,ConstraintType.MUST)],null);
+ if(!ds||Number(ds.rowsCount)!==1||String(ds.getValue(0,chave))!==id)return "";
+ return identidade(ds.getValue(0,"requesterId"));
+}
+function impedirAutoaprovacao(form,s){
+ if(identidade(form.getValue("decisao_"+s))!=="aprovar")return;
+ for(var i=0;i<doSolicitante.length;i++)if(doSolicitante[i]===s)return;
+ var ator=identidade(getValue("WKUser")),declarado=identidade(form.getValue("matSolicitante")),dono="";
+ try{dono=solicitanteRegistrado();}catch(e){dono="";}
+ if(!ator||!dono||!declarado)throw "Não foi possível confirmar o solicitante. A aprovação foi bloqueada.";
+ if(ator===dono||ator===declarado)throw "Quem solicitou não pode aprovar o próprio pedido.";
+}
 
 function validateForm(form){
  if(String(getValue("WKCompletTask"))!=="true")return;
@@ -74,5 +93,6 @@ function validateForm(form){
   for(i=0;i<etapas.length&&etapas[i]!==s;i++){
    if(v("decisao_"+etapas[i])!=="aprovar")throw "Aprovação anterior pendente.";
   }
+  impedirAutoaprovacao(form,s);
  }
 }

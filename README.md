@@ -39,7 +39,7 @@ Para abrir no Eclipse com o plugin do Fluig Studio, use **File > Import > Existi
 | RH | Admissão, Demissão, Férias, Horas extras |
 | TI | Gestão de chamados, Help Desk, Ordens de serviço |
 
-Cada análise tem três saídas. Aprovar segue para a próxima etapa, devolver exige motivo e reinicia a aprovação, recusar encerra o fluxo. Os fluxos cobrem a decisão das pessoas. Gravação em ERP, publicação no GED e portais externos precisam de implementação própria.
+Cada análise tem três saídas. Aprovar segue para a próxima etapa, devolver exige motivo e reinicia a aprovação, recusar encerra o fluxo. A regra recusa que quem abre a solicitação aprove o próprio pedido (testada em simulação, a homologar no servidor), exceto no aceite final de Gestão de chamados e Ordens de serviço. Os fluxos cobrem a decisão das pessoas. Gravação em ERP, publicação no GED e portais externos precisam de implementação própria.
 
 ## O que há em cada pasta
 
@@ -64,6 +64,7 @@ node laboratorio/fases/teste.js
 node laboratorio/fases/cenarios.test.js
 node fluig-knowledge/examples/original-implementations/teste.js
 node eclipse-fluig/piloto/dataset.test.js
+node --test eclipse-fluig/abuso.test.js
 python -X utf8 laboratorio/test_processo.py
 python -X utf8 laboratorio/testar_dados.py
 python -X utf8 ferramentas/test_verificar_publicacao.py

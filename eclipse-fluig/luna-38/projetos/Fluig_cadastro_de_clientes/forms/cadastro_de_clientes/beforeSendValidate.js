@@ -29,7 +29,7 @@ function conferir(s,ler,todos){
   return "";
  }
  for(var i=0;i<etapas.length;i++)if(etapas[i]===s){
-  var d=v("decisao_"+s);
+  var d=String(ler("decisao_"+s)||"");
   if(!/^(aprovar|devolver|recusar)$/.test(d))return "Selecione a decisão desta etapa.";
   if(d!=="aprovar"&&!v("motivo_"+s))return "Justifique a devolução ou recusa.";
   if(v("motivo_"+s).length>1000)return "Justificativa muito longa.";

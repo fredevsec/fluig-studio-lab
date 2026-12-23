@@ -1,8 +1,9 @@
 var etapaAtual=5,somenteLeitura=false;
-function getValue(k){return {WKNumState:etapaAtual,WKNumProces:100,WKCompletTask:true,WKUser:"demo"}[k];}
+function getValue(k){return {WKNumState:etapaAtual,WKNumProces:100,WKCompletTask:true,WKUser:etapaAtual>6?"aprovador":"demo"}[k];}
+var ConstraintType={MUST:1},DatasetFactory={createConstraint:function(k,v){return v;},getDataset:function(n,f,c){return {rowsCount:1,getValue:function(i,k){return k==="requesterId"?"demo":c[0];}};}};
 var fluigAPI={getUserService:function(){return {getCurrent:function(){return {getFullName:function(){return "Pessoa Exemplo";},getEmail:function(){return "teste@example.invalid";}};}};}};
 function campo(k){return document.getElementById(k);}
-var form={getFormMode:function(){return "MOD";},getValue:function(k){return campo(k).value;},setValue:function(k,v){campo(k).value=v;},setEnabled:function(k,b){campo(k).disabled=!b;}};
+var form={setEnhancedSecurityHiddenInputs:function(){},getFormMode:function(){return "MOD";},getValue:function(k){return campo(k).value;},setValue:function(k,v){campo(k).value=v;},setEnabled:function(k,b){campo(k).disabled=!b;}};
 function render(){
  displayFields(form,{append:function(){}});
  enableFields(form);

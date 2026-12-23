@@ -81,8 +81,9 @@ function displayFields(form,customHTML){
 """)
 save('events/enableFields.js',"""
 function enableFields(form){
+ form.setEnhancedSecurityHiddenInputs(true);
  var s=Number(getValue("WKNumState")),edit=String(form.getFormMode())!=="VIEW";
- function grupo(keys,ativo){for(var i=0;i<keys.length;i++)form.setEnabled(keys[i],edit&&ativo);}
+ function grupo(keys,ativo){for(var i=0;i<keys.length;i++)if(edit&&ativo)form.setEnabled(keys[i],true);else form.setEnabled(keys[i],false,true);}
  grupo(["inicio","fim","substituto","observacao"],s===0||s===5||s===6);
  grupo(["decisao_7","motivo_7"],s===7);
  grupo(["decisao_9","motivo_9"],s===9);
@@ -114,7 +115,8 @@ function feriasValidar(s,v){
  return "";
 }
 """
-save('events/validateForm.js',identity+common+"""
+segregacao='var doSolicitante=[];\n'+(base.parents[1]/'fluxos-studio/segregacao.js').read_text(encoding='utf8')
+save('events/validateForm.js',identity+common+segregacao+"""
 function validateForm(form){
  if(String(getValue("WKCompletTask"))!=="true")return;
  var s=Number(getValue("WKNumState"));
@@ -137,6 +139,7 @@ function validateForm(form){
   form.setValue("decisao_7","");form.setValue("decisao_9","");
   form.setValue("motivo_7","");form.setValue("motivo_9","");
  }else{
+  impedirAutoaprovacao(form,s);
   if(s===9&&v("decisao_7")!=="aprovar")throw "A aprovação do gestor está pendente.";
   if(v("decisao_"+s)==="aprovar"&&(v("situacaoVinculo")!=="ok"||!v("chapa")||!v("coligada")||!(feriasDias(v("inicio"),v("fim"))>0)||v("dias")!==String(feriasDias(v("inicio"),v("fim")))))throw "Devolva ao solicitante para revisar o vínculo e o período.";
  }
